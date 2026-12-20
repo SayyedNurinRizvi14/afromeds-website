@@ -1,0 +1,333 @@
+.al-hero {
+  position: relative;
+  z-index: 2;
+  height: 240vh;
+}
+.al-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  display: grid;
+  grid-template-columns: minmax(0, 540px) 1fr;
+  grid-template-rows: 1fr auto;
+  padding-top: 96px;
+  padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px));
+}
+.al-copy {
+  align-self: center;
+  min-width: 0;
+}
+.al-title {
+  margin: 10px 0 0;
+  font: 250 clamp(3rem, 7.4vw, 7.4rem)/.9 var(--f-display);
+  letter-spacing: -.05em;
+  text-transform: uppercase;
+}
+.al-title span {
+  display: block;
+}
+.al-lede {
+  margin: var(--s3) 0 var(--s4);
+  max-width: 46ch;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.al-label {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+  justify-self: center;
+  margin: 0 0 2vh;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  text-align: center;
+  pointer-events: none;
+  transition: opacity .3s;
+}
+.al-label .mono {
+  color: var(--muted);
+  font-size: .56rem;
+}
+.al-label b {
+  font: 250 clamp(1.1rem, 1.8vw, 1.6rem)/1.15 var(--f-display);
+  text-transform: uppercase;
+  letter-spacing: -.01em;
+}
+.al-label i {
+  font-style: normal;
+  color: var(--muted);
+  font-size: .52rem;
+  opacity: .7;
+}
+.al-figs {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+.al-figs div {
+  padding: 18px 18px 0 0;
+  min-width: 0;
+}
+.al-figs div + div {
+  padding-left: 18px;
+  border-left: 1px solid var(--line);
+}
+.al-figs dt {
+  color: var(--muted);
+  font-size: .56rem;
+}
+.al-figs dd {
+  margin: 10px 0 0;
+  font: 250 clamp(1.3rem, 2.4vw, 2.2rem)/1 var(--f-display);
+  letter-spacing: -.03em;
+}
+.al-browse {
+  position: relative;
+  z-index: 2;
+  padding-top: var(--s6);
+}
+.br-head h2 {
+  font-size: clamp(2rem, 4.4vw, 4rem);
+}
+.br-bar {
+  position: sticky;
+  top: 76px;
+  z-index: 20;
+  display: grid;
+  gap: 12px;
+  margin: var(--s4) 0 var(--s3);
+  padding: 14px 16px;
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  background: rgba(7, 8, 12, .82);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+}
+.br-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.br-row .search {
+  flex: 1;
+  min-width: 200px;
+}
+.br-mode {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+}
+.br-mode button {
+  height: 34px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  font: 500 .62rem/1 var(--f-mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all .25s;
+}
+.br-mode button[aria-selected=true] {
+  background: var(--fg);
+  color: #07080c;
+}
+.br-az {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  transition: opacity .3s;
+}
+.br-az.off {
+  opacity: .35;
+}
+.br-az button {
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--fg);
+  font: 500 .7rem/1 var(--f-mono);
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+.br-az button:hover:not(:disabled) {
+  background: rgba(255, 255, 255, .08);
+}
+.br-az button:disabled {
+  color: rgba(238, 241, 246, .18);
+  cursor: default;
+}
+.br-az button.on {
+  background: var(--grad);
+  color: #fff;
+}
+.br-row .count {
+  margin: 0 0 0 auto;
+}
+.br-list {
+  display: grid;
+  gap: var(--s5);
+}
+.br-group {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: var(--s3);
+  align-items: start;
+  scroll-margin-top: 220px;
+}
+.br-group.rg {
+  grid-template-columns: minmax(0, 1fr);
+}
+.bg-head {
+  position: sticky;
+  top: 240px;
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+.br-group.rg .bg-head {
+  position: static;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.bg-letter {
+  font: 200 clamp(4rem, 8vw, 7.5rem)/.85 var(--f-display);
+  letter-spacing: -.06em;
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 0;
+}
+.bg-title {
+  font-size: clamp(1.6rem, 3vw, 2.6rem);
+}
+.bg-sub {
+  margin: 0;
+  color: var(--muted);
+  font-size: .56rem;
+  max-width: 60ch;
+  line-height: 1.6;
+}
+.br-group.rg .bg-sub {
+  grid-column: 1;
+  text-transform: none;
+  letter-spacing: .02em;
+  font-family: var(--f-body);
+  font-size: .9rem;
+}
+.br-group.rg .bg-head .btn {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+.br-group .grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.br-group.rg .grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.br-group .grid.list {
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (max-width:1100px) {
+  .br-group .grid,
+  .br-group.rg .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width:760px), (max-aspect-ratio:4/5) {
+  .al-hero {
+    height: 200vh;
+  }
+  .al-sticky {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 1fr auto auto;
+    padding-top: 84px;
+  }
+  .al-copy {
+    grid-row: 2;
+    align-self: end;
+    padding-bottom: var(--s3);
+  }
+  .al-label {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: end;
+    margin-bottom: 8px;
+  }
+  .al-title {
+    font-size: clamp(2.6rem, 13vw, 3.6rem);
+  }
+  .al-lede {
+    font-size: .92rem;
+    margin-bottom: var(--s3);
+  }
+  .al-figs {
+    grid-row: 3;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .al-figs div {
+    padding: 12px 12px 0 0;
+  }
+  .al-figs div:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .br-bar {
+    top: 64px;
+    padding: 10px;
+    gap: 8px;
+  }
+  .br-az {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    max-width: 100%;
+  }
+  .br-az::-webkit-scrollbar {
+    display: none;
+  }
+  .br-az button {
+    flex: 0 0 28px;
+  }
+  .br-row .chips-filter {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    scrollbar-width: none;
+  }
+  .br-row .count {
+    margin: 0;
+  }
+  .br-group {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .bg-head {
+    position: static;
+    grid-template-columns: auto 1fr;
+    align-items: end;
+    gap: 12px;
+  }
+  .bg-letter {
+    font-size: 3.6rem;
+  }
+  .br-group .grid,
+  .br-group.rg .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

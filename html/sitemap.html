@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sitemap — Afromeds</title>
+<meta name="description" content="Every page of the Afromeds website on one map: products, catalogues, help and all 43 instruments.">
+<meta property="og:title" content="Sitemap — Afromeds">
+<meta property="og:description" content="Every page, on one map.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/products/lab/lt-cwc101.webp">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/category.css">
+<link rel="stylesheet" href="../css/sitemap.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+<script src="../js/products-data.js"></script>
+</head>
+<body class="page-category page-sitemap">
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+
+document.documentElement.classList.add("fx-hold");
+
+setTimeout(function() {
+  document.documentElement.classList.remove("fx-hold");
+}, 5e3);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span></span><span></span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote data-cursor>Request a quote</button>
+</header>
+
+<main id="main">
+  <section class="sm-hero" id="hero" aria-labelledby="smTitle">
+    <div class="sm-copy">
+      <p class="eyebrow mono">Sitemap · 22 pages · 43 instruments</p>
+      <h1 class="sm-title" id="smTitle"><span>Every page,</span><span>on one <b class="grad">plan.</b></span></h1>
+      <p class="sm-lede">Like the directory at a hospital entrance: four wings, every room labelled. Pick a room on the plan, or find a page by name.</p>
+      <form class="sm-find" id="smFind" role="search" autocomplete="off">
+        <label class="sr" for="smInput">Find a page or an instrument</label>
+        <i class="sm-find-ic" aria-hidden="true"></i>
+        <input id="smInput" type="search" placeholder="Find a page or an instrument" enterkeyhint="go">
+        <span class="sm-hits mono" id="smHits" aria-live="polite"></span>
+      </form>
+    </div>
+    <div class="sm-plan" id="smPlan" aria-hidden="true"><p class="sm-you mono" id="smYou"><b>You are here</b> · Sitemap</p></div>
+  </section>
+
+  <section class="sm-dir" id="pages" aria-label="All pages"><section class="sm-dist" data-dist="start" aria-labelledby="d-start"><header><span class="mono">01 · 4 pages</span><h2 id="d-start">Start here</h2></header><ol><li><a class="sm-link" href="index.html" data-page="index.html" data-cursor><span class="sm-n mono">01</span><b>Home</b><small>The whole range, from the molecule to the instrument</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="aboutus.html" data-page="aboutus.html" data-cursor><span class="sm-n mono">02</span><b>About us</b><small>Specified, matched to your power, installed and supported</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="contactus.html" data-page="contactus.html" data-cursor><span class="sm-n mono">03</span><b>Contact</b><small>WhatsApp, call, email, or the full quote request</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="career.html" data-page="career.html" data-cursor><span class="sm-n mono">04</span><b>Careers</b><small>Teams, openings and how to apply</small><i aria-hidden="true">→</i></a></li></ol></section><section class="sm-dist" data-dist="products" aria-labelledby="d-products"><header><span class="mono">02 · 7 pages</span><h2 id="d-products">Products</h2></header><ol><li><a class="sm-link" href="section.html" data-page="section.html" data-cursor><span class="sm-n mono">01</span><b>All sections</b><small>Six sections, fifteen types, every instrument</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="category.html" data-page="category.html" data-cursor><span class="sm-n mono">02</span><b>Laboratory equipment</b><small>Centrifuges, incubators, water baths, balances</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="subcategory.html" data-page="subcategory.html" data-cursor><span class="sm-n mono">03</span><b>High-speed centrifuges</b><small>Every high-speed model, side by side</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="description.html" data-page="description.html" data-cursor><span class="sm-n mono">04</span><b>Cell washer centrifuge</b><small>One instrument, in full detail</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="allproduct.html" data-page="allproduct.html" data-cursor><span class="sm-n mono">05</span><b>All products</b><small>All 43 instruments, filtered and sorted</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="searchproduct.html" data-page="searchproduct.html" data-cursor><span class="sm-n mono">06</span><b>Search</b><small>Find a model by name, number or figure</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="compare.html" data-page="compare.html" data-cursor><span class="sm-n mono">07</span><b>Compare</b><small>Up to three instruments, row by row</small><i aria-hidden="true">→</i></a></li></ol></section><section class="sm-dist" data-dist="catalogues" aria-labelledby="d-catalogues"><header><span class="mono">03 · 3 pages</span><h2 id="d-catalogues">Catalogues &amp; gallery</h2></header><ol><li><a class="sm-link" href="allcatalog.html" data-page="allcatalog.html" data-cursor><span class="sm-n mono">01</span><b>All catalogues</b><small>Six catalogue books, page by page</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="singlecatalog.html" data-page="singlecatalog.html" data-cursor><span class="sm-n mono">02</span><b>Product catalogue</b><small>One instrument as a book, or a PDF</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="gallery.html" data-page="gallery.html" data-cursor><span class="sm-n mono">03</span><b>Gallery</b><small>Every instrument and photograph, in a showroom</small><i aria-hidden="true">→</i></a></li></ol></section><section class="sm-dist" data-dist="help" aria-labelledby="d-help"><header><span class="mono">04 · 8 pages</span><h2 id="d-help">Help, guides &amp; legal</h2></header><ol><li><a class="sm-link" href="blog.html" data-page="blog.html" data-cursor><span class="sm-n mono">01</span><b>Guides</b><small>Notes from the lab on choosing equipment</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="faq.html" data-page="faq.html" data-cursor><span class="sm-n mono">02</span><b>FAQ</b><small>32 answers on quotes, power, delivery, service</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="privacypolicy.html" data-page="privacypolicy.html" data-cursor><span class="sm-n mono">03</span><b>Privacy policy</b><small>How your details are handled</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="termsandconditions.html" data-page="termsandconditions.html" data-cursor><span class="sm-n mono">04</span><b>Terms and conditions</b><small>Quotations, orders, delivery, warranty</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="sitemap.html" data-page="sitemap.html" data-cursor><span class="sm-n mono">05</span><b>Sitemap</b><small>Every page, on one map</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="signin.html" data-page="signin.html" data-cursor><span class="sm-n mono">06</span><b>Sign in</b><small>Your quotations, orders and papers</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="myaccount.html" data-page="myaccount.html" data-cursor><span class="sm-n mono">07</span><b>My account</b><small>Quotations, orders, documents, profile</small><i aria-hidden="true">→</i></a></li><li><a class="sm-link" href="addtocart.html" data-page="addtocart.html" data-cursor><span class="sm-n mono">08</span><b>Equipment list</b><small>Quantities and power, then one quotation</small><i aria-hidden="true">→</i></a></li></ol></section></section>
+
+  <section class="sm-prods" id="instruments" aria-labelledby="ipTitle">
+    <div class="sm-head"><p class="eyebrow mono">Every instrument</p><h2 class="display" id="ipTitle">43 instruments,<br><b class="grad">each with its catalogue.</b></h2></div>
+    <div class="sm-cats"><section class="sm-cat"><header><h3>Laboratory</h3><span class="mono">24</span></header><ul><li><a class="sm-prod" href="singlecatalog.html?p=lt-cwc101" data-cursor><b>Cell Washer Centrifuge</b><span class="mono">LT-CWC101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-bsc101" data-cursor><b>Blood Serum Centrifuge</b><span class="mono">LT-BSC101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-hc101" data-cursor><b>High-Speed Centrifuge</b><span class="mono">LT-HC101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-gc102" data-cursor><b>Gel Card Centrifuge</b><span class="mono">LT-GC102</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-bi101" data-cursor><b>Biochemical Incubator</b><span class="mono">LT-BI101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-ci201" data-cursor><b>Carbon Dioxide Incubator</b><span class="mono">LT-CI201</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-ai101" data-cursor><b>Anaerobic Incubator</b><span class="mono">LT-AI101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-bi601" data-cursor><b>Biological Indicator Incubator</b><span class="mono">LT-BI601</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-ctb101" data-cursor><b>Constant Temperature Water Bath</b><span class="mono">LT-CTB101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-ctb201" data-cursor><b>Constant Temperature Water Bath</b><span class="mono">LT-CTB201</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-ssb301" data-cursor><b>Stainless Steel Water Bath</b><span class="mono">LT-SSB301</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-swb101" data-cursor><b>Shaking Water Bath</b><span class="mono">LT-SWB101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-ab103" data-cursor><b>Analytical Balance</b><span class="mono">LT-AB103</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-ab100" data-cursor><b>Analytical Balance</b><span class="mono">LT-AB100</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-msb101" data-cursor><b>Magnetic Sensor Analytical Balance</b><span class="mono">LT-MSB101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-pb301" data-cursor><b>Precision Balance</b><span class="mono">LT-PB301</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-hc102" data-cursor><b>High-Speed Centrifuge</b><span class="mono">LT-HC102</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-hc103" data-cursor><b>High-Speed Centrifuge</b><span class="mono">LT-HC103</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-hc104" data-cursor><b>High-Speed Centrifuge</b><span class="mono">LT-HC104</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-hc301" data-cursor><b>High-Speed Centrifuge</b><span class="mono">LT-HC301</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-hc302" data-cursor><b>High-Speed Centrifuge</b><span class="mono">LT-HC302</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-hc303" data-cursor><b>High-Speed Centrifuge</b><span class="mono">LT-HC303</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-hc304" data-cursor><b>High-Speed Centrifuge</b><span class="mono">LT-HC304</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-hc305" data-cursor><b>High-Speed Centrifuge</b><span class="mono">LT-HC305</span></a></li></ul></section><section class="sm-cat"><header><h3>Sterilization</h3><span class="mono">4</span></header><ul><li><a class="sm-prod" href="singlecatalog.html?p=lt-bta101" data-cursor><b>Bench Top Autoclave</b><span class="mono">LT-BTA101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-ha101" data-cursor><b>Horizontal Autoclave</b><span class="mono">LT-HA101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-bsc201" data-cursor><b>Biological Safety Cabinet Class II A2</b><span class="mono">LT-BSC201</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-vlb201" data-cursor><b>Vertical Laminar Flow Clean Bench</b><span class="mono">LT-VLB201</span></a></li></ul></section><section class="sm-cat"><header><h3>Cold chain</h3><span class="mono">4</span></header><ul><li><a class="sm-prod" href="singlecatalog.html?p=stuf-a11" data-cursor><b>−86 °C ULT Upright Freezer</b><span class="mono">STUF-A11</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=sbbr-a10" data-cursor><b>4 °C Blood Bank Refrigerator</b><span class="mono">SBBR-A10</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=stpr-a10" data-cursor><b>5℃ Pharmacy Refrigerator</b><span class="mono">STPR-A10</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=ssfd-a10" data-cursor><b>Standard Freeze Dryer</b><span class="mono">SSFD-A10</span></a></li></ul></section><section class="sm-cat"><header><h3>Analytical</h3><span class="mono">3</span></header><ul><li><a class="sm-prod" href="singlecatalog.html?p=lt-duv301" data-cursor><b>Double Beam UV-Vis Spectrophotometer</b><span class="mono">LT-DUV301</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-bpm201" data-cursor><b>Benchtop pH Meter</b><span class="mono">LT-BPM201</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-pt201" data-cursor><b>Potentiometric Titrator</b><span class="mono">LT-PT201</span></a></li></ul></section><section class="sm-cat"><header><h3>Microscopy</h3><span class="mono">4</span></header><ul><li><a class="sm-prod" href="singlecatalog.html?p=lt-bm101" data-cursor><b>Biological Microscope</b><span class="mono">LT-BM101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-sm301" data-cursor><b>Stereo Microscope</b><span class="mono">LT-SM301</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-rmt301" data-cursor><b>Rotary Microtome</b><span class="mono">LT-RMT301</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-am101" data-cursor><b>Automatic Microtome</b><span class="mono">LT-AM101</span></a></li></ul></section><section class="sm-cat"><header><h3>Diagnostics</h3><span class="mono">4</span></header><ul><li><a class="sm-prod" href="singlecatalog.html?p=lt-rtp101" data-cursor><b>Real Time PCR</b><span class="mono">LT-RTP101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-gtc101" data-cursor><b>Gradient Thermal Cycler</b><span class="mono">LT-GTC101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-bcc101" data-cursor><b>Blood Cell Counter</b><span class="mono">LT-BCC101</span></a></li><li><a class="sm-prod" href="singlecatalog.html?p=lt-bca101" data-cursor><b>Blood Coagulation Analyzer</b><span class="mono">LT-BCA101</span></a></li></ul></section></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="q-volt">Voltage</label><select id="q-volt" name="voltage"><option value="">Not sure</option><option>100 V</option><option>110 V</option><option>115 V</option><option>120 V</option><option>220 V</option><option>230 V</option><option>240 V</option><option>415 V</option><option>480 V</option></select></div>
+      <div class="field"><label for="q-freq">Frequency</label><select id="q-freq" name="frequency"><option value="">Not sure</option><option>50 Hz</option><option>60 Hz</option></select></div>
+    </div>
+    <div class="field"><label for="q-msg">What do you need?</label><textarea id="q-msg" name="message" rows="3" placeholder="Equipment, quantity, delivery city"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<script>
+window.SM_PAGES = [ {
+  d: "start",
+  h: "index.html",
+  t: "Home"
+}, {
+  d: "start",
+  h: "aboutus.html",
+  t: "About us"
+}, {
+  d: "start",
+  h: "contactus.html",
+  t: "Contact"
+}, {
+  d: "start",
+  h: "career.html",
+  t: "Careers"
+}, {
+  d: "products",
+  h: "section.html",
+  t: "All sections"
+}, {
+  d: "products",
+  h: "category.html",
+  t: "Laboratory equipment"
+}, {
+  d: "products",
+  h: "subcategory.html",
+  t: "High-speed centrifuges"
+}, {
+  d: "products",
+  h: "description.html",
+  t: "Cell washer centrifuge"
+}, {
+  d: "products",
+  h: "allproduct.html",
+  t: "All products"
+}, {
+  d: "products",
+  h: "searchproduct.html",
+  t: "Search"
+}, {
+  d: "products",
+  h: "compare.html",
+  t: "Compare"
+}, {
+  d: "catalogues",
+  h: "allcatalog.html",
+  t: "All catalogues"
+}, {
+  d: "catalogues",
+  h: "singlecatalog.html",
+  t: "Product catalogue"
+}, {
+  d: "catalogues",
+  h: "gallery.html",
+  t: "Gallery"
+}, {
+  d: "help",
+  h: "blog.html",
+  t: "Guides"
+}, {
+  d: "help",
+  h: "faq.html",
+  t: "FAQ"
+}, {
+  d: "help",
+  h: "privacypolicy.html",
+  t: "Privacy policy"
+}, {
+  d: "help",
+  h: "termsandconditions.html",
+  t: "Terms and conditions"
+}, {
+  d: "help",
+  h: "sitemap.html",
+  t: "Sitemap"
+}, {
+  d: "help",
+  h: "signin.html",
+  t: "Sign in"
+}, {
+  d: "help",
+  h: "myaccount.html",
+  t: "My account"
+}, {
+  d: "help",
+  h: "addtocart.html",
+  t: "Equipment list"
+} ];
+</script>
+<script>
+setTimeout(function() {
+  if (!window.__afroReady) {
+    document.documentElement.classList.add("no-webgl");
+    document.body.classList.add("ready");
+  }
+}, 9e3);
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/sitemap.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>

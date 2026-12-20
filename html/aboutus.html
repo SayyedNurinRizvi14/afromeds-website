@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About — Afromeds</title>
+<meta name="description" content="Afromeds specifies, supplies, installs and supports laboratory, sterilization, cold-chain, analytical, microscopy and diagnostic equipment, matched to the power at your site.">
+<meta property="og:title" content="About — Afromeds">
+<meta property="og:description" content="Specified from the datasheet. Matched to your power. Installed and supported.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/products/lab/lt-cwc101.webp">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/category.css">
+<link rel="stylesheet" href="../css/about.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+<script src="../js/products-data.js"></script>
+</head>
+<body class="page-category page-about">
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+
+document.documentElement.classList.add("fx-hold");
+
+setTimeout(function() {
+  document.documentElement.classList.remove("fx-hold");
+}, 5e3);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span></span><span></span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote data-cursor>Request a quote</button>
+</header>
+
+<main id="main">
+  <section class="ab-hero" id="hero" aria-labelledby="abTitle">
+    <div class="ab-sticky">
+      <div class="ab-copy">
+        <p class="eyebrow mono">About Afromeds · <span id="abChN">01</span> / 03</p>
+        <h1 class="ab-title" id="abTitle"><span>Medical equipment,</span><span><b class="grad">specified.</b></span></h1>
+        <div class="ab-chs" id="abChs">
+          <div class="ab-ch on"><h2>We specify it.</h2><p>Every figure comes from the manufacturer’s datasheet. The Cell Washer Centrifuge LT-CWC101: 4,000 rpm, 2,000 × g, 12 × 7 ml.</p></div>
+          <div class="ab-ch"><h2>We match it to your power.</h2><p>100 to 480 V, 50 or 60 Hz. The −86 °C freezer STUF-A11 alarms on power failure and abnormal voltage, and is specified for the supply at your site.</p></div>
+          <div class="ab-ch"><h2>We install and support it.</h2><p>The Class II A2 biosafety cabinet LT-BSC201 is delivered, installed, checked on site and handed over with training for your staff.</p></div>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-light magnetic" href="contactus.html" data-cursor>Talk to us</a>
+          <a class="btn btn-ghost" href="#work" data-cursor>How we work</a>
+        </div>
+      </div>
+      <div class="ab-scan" id="abScan" aria-hidden="true">
+        <i class="sc-c tl"></i><i class="sc-c tr"></i><i class="sc-c bl"></i><i class="sc-c br"></i>
+        <div class="sc-ruler"></div>
+        <p class="sc-top mono"><span>Scan <b id="abPct">000</b>%</span><span id="abSlice">Slice 000 mm</span></p>
+        <p class="sc-bot mono"><span id="abModel">LT-CWC101</span><span id="abDims">485 × 320 × 255 mm</span></p>
+        <span class="sc-dim w mono" id="abDimW"></span><span class="sc-dim h mono" id="abDimH"></span>
+      </div>
+      <div class="ab-prog" aria-hidden="true"><i id="abProg"></i></div>
+    </div>
+  </section>
+
+  <section class="ab-what" aria-labelledby="whTitle">
+    <p class="eyebrow mono">What we do</p>
+    <h2 class="ab-state" id="whTitle">Afromeds supplies laboratory, sterilization, cold-chain, analytical, microscopy and diagnostic equipment to the people who <b class="grad">test, store and heal.</b> Every instrument is specified for the power at your site, delivered, installed and handed over with training.</h2>
+    <dl class="ab-stats">
+      <div><dt class="mono">Sections</dt><dd data-count="6">6</dd></div>
+      <div><dt class="mono">Instruments</dt><dd data-count="43">43</dd></div>
+      <div><dt class="mono">Types</dt><dd data-count="15">15</dd></div>
+      <div><dt class="mono">Temperature span</dt><dd>+134 <small>to</small> −86 <small>°C</small></dd></div>
+    </dl>
+  </section>
+
+  <section class="ab-secs" aria-labelledby="secTitle">
+    <div class="ab-head"><p class="eyebrow mono">Six sections</p><h2 class="display" id="secTitle">One supplier for<br>the <b class="grad">whole lab.</b></h2></div>
+    <div class="ab-grid" id="abGrid"></div>
+  </section>
+
+  <section class="ab-work" id="work" aria-labelledby="hwTitle">
+    <div class="ab-head"><p class="eyebrow mono">How we work</p><h2 class="display" id="hwTitle">From the first question<br>to a <b class="grad">running instrument.</b></h2></div>
+    <div class="hw-trace" aria-hidden="true"><svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path id="hwPath" d="M0 60 H170 L190 60 L200 30 L212 96 L224 8 L236 104 L248 60 H410 L430 60 L440 36 L452 90 L464 14 L476 100 L488 60 H650 L670 60 L680 34 L692 92 L704 12 L716 102 L728 60 H890 L910 60 L920 36 L932 90 L944 16 L956 100 L968 60 H1200"/><path id="hwGlow" d="M0 60 H170 L190 60 L200 30 L212 96 L224 8 L236 104 L248 60 H410 L430 60 L440 36 L452 90 L464 14 L476 100 L488 60 H650 L670 60 L680 34 L692 92 L704 12 L716 102 L728 60 H890 L910 60 L920 36 L932 90 L944 16 L956 100 L968 60 H1200"/></svg></div>
+    <ol class="hw-list"><li class="hw-step"><span class="hw-n mono">01</span><b>Tell us the work</b><p>The tests you run, the samples you keep, the space and the budget. A model number is welcome but not needed.</p></li><li class="hw-step"><span class="hw-n mono">02</span><b>We specify it</b><p>From the manufacturer’s datasheet: speed, capacity, temperature, and the voltage and frequency at your site.</p></li><li class="hw-step"><span class="hw-n mono">03</span><b>One written quotation</b><p>Model, what is included, warranty, delivery and lead time, in writing, before you order.</p></li><li class="hw-step"><span class="hw-n mono">04</span><b>Delivered and installed</b><p>Delivered to your site, installed and checked before handover.</p></li><li class="hw-step"><span class="hw-n mono">05</span><b>Training and support</b><p>Your staff are trained on the instrument; spare parts, rotors and service after the sale.</p></li></ol>
+  </section>
+
+  <section class="ab-prin" aria-labelledby="prTitle">
+    <div class="ab-head"><p class="eyebrow mono">What we stand behind</p><h2 class="display" id="prTitle">Four promises,<br><b class="grad">kept in writing.</b></h2></div>
+    <ol class="pr-list"><li class="pr-card"><span class="mono">01</span><b>Datasheet-honest</b><p>Every figure on this site comes from the manufacturer’s datasheet. If a number is not known, we do not print one.</p></li><li class="pr-card"><span class="mono">02</span><b>Your power, first</b><p>Mains differ from 100 to 480 V and 50 to 60 Hz. Each instrument is specified for the supply it will run on.</p></li><li class="pr-card"><span class="mono">03</span><b>Installed, not dropped off</b><p>An instrument is finished when it runs in your room and your staff can use it, not when the truck leaves.</p></li><li class="pr-card"><span class="mono">04</span><b>One quote, in writing</b><p>Several instruments, accessories and delivery on one quotation, so you can compare and approve it easily.</p></li></ol>
+  </section>
+
+  <section class="ab-who" aria-labelledby="whoTitle">
+    <p class="eyebrow mono">Who we supply</p>
+    <h2 class="display" id="whoTitle">Wherever samples are<br><b class="grad">tested and kept.</b></h2>
+    <ul class="who-list"><li>Hospitals</li><li>Clinics</li><li>Blood banks</li><li>Diagnostic laboratories</li><li>Research laboratories</li><li>Medical & science colleges</li><li>Pharmaceutical labs</li><li>Food & quality labs</li></ul>
+  </section>
+
+  <section class="ct-help">
+    <div class="help-card">
+      <div><p class="eyebrow mono">Start with a question</p>
+        <h2 class="display help-title">Tell us the work.<br>We’ll specify the <b class="grad">instrument.</b></h2></div>
+      <div class="help-actions">
+        <a class="btn btn-light btn-xl magnetic" href="contactus.html" data-cursor>Contact Afromeds</a>
+        <a class="btn btn-ghost" href="#" data-whatsapp data-cursor>WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="q-volt">Voltage</label><select id="q-volt" name="voltage"><option value="">Not sure</option><option>100 V</option><option>110 V</option><option>115 V</option><option>120 V</option><option>220 V</option><option>230 V</option><option>240 V</option><option>415 V</option><option>480 V</option></select></div>
+      <div class="field"><label for="q-freq">Frequency</label><select id="q-freq" name="frequency"><option value="">Not sure</option><option>50 Hz</option><option>60 Hz</option></select></div>
+    </div>
+    <div class="field"><label for="q-msg">What do you need?</label><textarea id="q-msg" name="message" rows="3" placeholder="Equipment, quantity, delivery city"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<script>
+(function f() {
+  setTimeout(function() {
+    if (window.__afroReady) return;
+    if (document.readyState === "loading") return f();
+    document.documentElement.classList.add("no-webgl");
+    document.body.classList.add("ready");
+  }, 9e3);
+})();
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script>
+if (location.protocol === "file:") document.write('<script src="../js/images.js"><\/script><script src="../js/images-all.js"><\/script>');
+</script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/aboutus.js"></script>
+<script src="../js/fallback2d.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>

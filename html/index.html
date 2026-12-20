@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Afromeds — Medical Equipment</title>
+<meta name="description" content="Afromeds supplies laboratory, sterilization, cold-chain, analytical and diagnostic equipment. Request a quote.">
+<meta property="og:title" content="Afromeds — Medical & Laboratory Equipment">
+<meta property="og:description" content="Precision that saves lives. Laboratory, sterilization, cold-chain and diagnostic equipment.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/logo.png">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/SplitText.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+</head>
+<body>
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div id="preloader" aria-live="polite">
+  <div class="pl-bar pl-top"></div>
+  <div class="pl-bar pl-bottom"></div>
+  <div class="pl-inner">
+    <div class="pl-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></div>
+    <div class="pl-meta"><span class="mono">Calibrating instruments</span><span class="mono pl-count" id="plCount">000</span></div>
+    <div class="pl-line"><span id="plLine"></span></div>
+  </div>
+  <button class="pl-skip mono" id="skipIntro" type="button">Skip intro</button>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+<div class="letterbox" aria-hidden="true"><span></span><span></span></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote data-cursor>Request a quote</button>
+</header>
+
+<div class="hud" aria-hidden="true">
+  <div class="hud-l mono"><span class="hud-dot"></span><span id="hudChapter">01 / Precision</span></div>
+  <div class="hud-c mono" id="hudCoord">X 0.00  Y 0.00  Z 9.60</div>
+  <div class="hud-r mono"><span id="hudPct">000</span><span class="hud-unit">%</span></div>
+  <div class="hud-track"><span id="hudFill"></span></div>
+</div>
+<button class="motion-toggle mono" id="motionToggle" type="button" aria-pressed="false">Reduce motion</button>
+<button class="fs-toggle mono" id="fsToggle" type="button" aria-label="Full screen">Full screen</button>
+
+<main id="main">
+
+  <section class="ch ch-hero" id="hero" data-chapter="01 / Precision">
+    <div class="sticky hero-stage">
+      <p class="eyebrow mono hero-eyebrow"><span>Laboratory</span><span>Sterilization</span><span>Cold chain</span><span>Diagnostics</span></p>
+      <h1 class="hero-title" id="heroTitle"><span class="ht-1">Precision</span><span class="ht-2">that saves <b class="grad">lives</b></span></h1>
+      <div class="hero-foot">
+        <p class="lede">Laboratory and hospital equipment, specified with care and supported long after delivery.</p>
+        <div class="cta-row">
+          <button class="btn btn-light magnetic" type="button" data-quote data-cursor>Request a quote</button>
+          <a class="btn btn-ghost" href="#" data-whatsapp data-cursor>WhatsApp enquiry</a>
+        </div>
+      </div>
+      <div class="scroll-cue mono" aria-hidden="true"><span></span>Scroll to enter</div>
+    </div>
+  </section>
+
+  <section class="ch ch-morph" id="morph" data-chapter="02 / Form">
+    <div class="sticky">
+      <div class="morph-lines" aria-live="polite">
+        <h2 class="display morph-line" data-step="0">From the <b class="grad">molecule</b></h2>
+        <h2 class="display morph-line" data-step="1">to the <b class="grad">ward</b></h2>
+        <h2 class="display morph-line" data-step="2">to the <b class="grad">machine</b></h2>
+      </div>
+      <ol class="morph-index mono" aria-label="Stages">
+        <li data-step="0">Helix</li><li data-step="1">Cross</li><li data-step="2">Gantry</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ch ch-product" id="product" data-chapter="03 / Instrument">
+    <div class="sticky">
+      <div class="product-head">
+        <p class="eyebrow mono">Featured · Cell washer centrifuge</p>
+        <h2 class="display section-title">One instrument.<br>Every detail <b class="grad">on record.</b></h2>
+      </div>
+      <div class="hotspots" id="hotspots">
+        <button class="hotspot" type="button" data-i="0" aria-label="Feature A"><span></span></button>
+        <button class="hotspot" type="button" data-i="1" aria-label="Feature B"><span></span></button>
+        <button class="hotspot" type="button" data-i="2" aria-label="Feature C"><span></span></button>
+        <svg class="leaders" id="leaders" aria-hidden="true"></svg>
+      </div>
+      <ul class="callouts">
+        <li class="callout" data-i="0"><span class="mono">A</span><div><h3>Electric lid lock</h3><p>The lid locks electrically while the rotor runs.</p></div></li>
+        <li class="callout" data-i="1"><span class="mono">B</span><div><h3>LED display</h3><p>Speed, RCF and time on one front panel.</p></div></li>
+        <li class="callout" data-i="2"><span class="mono">C</span><div><h3>Imbalance protection</h3><p>Guards every run against an uneven load.</p></div></li>
+      </ul>
+      <div class="product-cta">
+        <button class="btn btn-light magnetic" type="button" data-quote data-cursor>Request a quote</button>
+        <a class="btn btn-ghost" href="description.html" data-cursor>View product</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ch ch-cat" id="categories" data-chapter="04 / Catalogue">
+    <div class="sticky cat-wrap">
+      <aside class="cat-menu">
+        <p class="eyebrow mono">What are you looking for?</p>
+        <ul id="catList" role="tablist" aria-label="Product categories"></ul>
+        <a class="btn btn-light btn-sm" href="category.html" data-cursor>View all laboratory equipment →</a>
+        <button class="btn btn-ghost btn-sm" type="button" data-quote data-cursor>Ask us anything</button>
+      </aside>
+      <div class="cat-products" id="catProducts" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="ch ch-trust" id="trust" data-chapter="05 / Process">
+    <div class="trust-inner">
+      <div class="trust-head">
+        <p class="eyebrow mono">How we work</p>
+        <h2 class="display section-title reveal-lines">From specification<br>to <b class="grad">service.</b></h2>
+      </div>
+      <ol class="steps">
+        <li class="step"><span class="mono">01</span><h3>Specify</h3><p>We match the equipment to your tests, your space and your budget.</p></li>
+        <li class="step"><span class="mono">02</span><h3>Source</h3><p>Supplied with the manuals and warranty papers your auditors ask for.</p></li>
+        <li class="step"><span class="mono">03</span><h3>Install</h3><p>Delivered, installed and checked on site before handover.</p></li>
+        <li class="step"><span class="mono">04</span><h3>Support</h3><p>Training for your staff and service after the sale.</p></li>
+      </ol>
+      <div class="people" id="people" hidden></div>
+      <div class="stats" id="stats" hidden></div>
+      <div class="certs" id="certs" hidden><p class="eyebrow mono">Certifications</p><ul id="certList"></ul></div>
+    </div>
+    <div class="ribbon" id="ribbonWrap" aria-label="Clients" hidden><div class="ribbon-track" id="ribbon"></div></div>
+  </section>
+
+  <section class="ch ch-finale" id="finale" data-chapter="06 / Contact">
+    <div class="finale-inner">
+      <p class="eyebrow mono">Start an enquiry</p>
+      <h2 class="display finale-title" id="finaleTitle">Tell us what<br>the ward <b class="grad">needs.</b></h2>
+      <div class="cta-row">
+        <button class="btn btn-light btn-xl magnetic" type="button" data-quote data-cursor>Request a quote</button>
+        <a class="btn btn-ghost" href="#" data-whatsapp data-cursor>WhatsApp</a>
+      </div>
+      <p class="contact-line mono" id="contactLine" hidden><span data-copy="phone"></span><span>·</span><span data-copy="email"></span></p>
+    </div>
+  </section>
+  <div class="zone" id="catalogue-zone">
+    <section class="reel" id="reel" aria-labelledby="reelTitle">
+      <div class="reel-pin">
+        <div class="reel-head"><p class="eyebrow mono">In motion</p><h2 class="display" id="reelTitle">Built for the <b class="grad">real lab.</b></h2></div>
+        <div class="reel-frame" id="reelFrame">
+          <div class="reel-fallback" id="reelFallback" aria-hidden="true"></div>
+          <video id="reelVideo" muted loop playsinline preload="auto" poster="../assets/video/motion-1.jpg" aria-label="Afromeds motion film"><source src="../assets/video/motion-1-720.mp4" type="video/mp4" media="(max-width: 900px)"><source src="../assets/video/motion-1.mp4" type="video/mp4"></video>
+          <div class="reel-tint" aria-hidden="true"></div>
+          <div class="reel-shade"></div>
+          <div class="reel-cap"><span class="mono">Afromeds · Medical &amp; laboratory equipment</span><button class="reel-sound mono" type="button" id="reelSound" hidden>Sound on</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="zone-sec" aria-labelledby="zc-title">
+      <div class="zone-head"><div><p class="eyebrow mono">Shop by category</p><h2 class="display" id="zc-title">Six ranges.<br>One <b class="grad">supplier.</b></h2></div>
+        <p>Every range below is quoted, delivered and supported by Afromeds. Pick a category to see its equipment.</p></div>
+      <div class="cat-tiles" data-afro="categories"></div>
+    </section>
+
+    <section class="zone-sec" aria-label="Featured equipment">
+      <div class="featured" data-afro="featured"></div>
+    </section>
+
+    <section class="zone-sec film" aria-labelledby="zf-title">
+      <div class="film-grid">
+        <div class="film-media" id="filmMedia"><img src="../assets/people/02.jpg" alt="Clinician at her desk" loading="lazy"><video id="filmVideo" class="film-orb" muted loop playsinline preload="metadata" poster="../assets/video/motion-2.jpg" aria-hidden="true"><source src="../assets/video/motion-2-720.mp4" type="video/mp4" media="(max-width: 900px)"><source src="../assets/video/motion-2.mp4" type="video/mp4"></video><span class="film-tag mono">Afromeds</span></div>
+        <div class="film-copy"><p class="eyebrow mono">From our floor to yours</p><h2 class="display" id="zf-title">Specified, delivered,<br>installed, <b class="grad">supported.</b></h2>
+          <p>We match the model to your tests, supply it with the manuals and warranty papers, install it on site and train your staff.</p>
+          <div class="cta-row"><button class="btn btn-light magnetic" type="button" data-quote data-cursor>Request a quote</button><a class="btn btn-ghost" href="#" data-whatsapp data-cursor>WhatsApp</a></div></div>
+      </div>
+    </section>
+
+    <section class="zone-sec" aria-labelledby="zp-title">
+      <div class="zone-head"><div><p class="eyebrow mono">Popular products</p><h2 class="display" id="zp-title">Most requested <b class="grad">equipment</b></h2></div>
+        <div class="rail-nav"><button type="button" data-afro-scroll="prev" aria-label="Previous products">←</button><button type="button" data-afro-scroll="next" aria-label="Next products">→</button></div></div>
+      <div class="tabs" role="tablist" aria-label="Filter popular products" data-afro="popular-tabs"></div>
+      <div class="rail-wrap" style="margin-top:var(--s3)"><div class="rail" data-afro="popular"></div></div>
+    </section>
+
+    <section class="zone-sec quote-sec" id="quote-section" aria-labelledby="zq-title">
+      <div class="lead"><p class="eyebrow mono">Request a quote</p><h2 class="display" id="zq-title">Tell us the equipment.<br>We send the <b class="grad">quote.</b></h2>
+        <p>Share the model, quantity and power supply. Our team replies with pricing, availability and technical details.</p>
+        <ol class="steps-mini"><li><span>01</span>Choose the equipment and quantity</li><li><span>02</span>Add voltage and frequency for your site</li><li><span>03</span>Receive pricing and delivery details</li></ol></div>
+      <form class="iq" id="inlineQuote" novalidate>
+        <div class="field-row"><div class="field"><label for="iq-name">Full name</label><input id="iq-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="iq-email">Email</label><input id="iq-email" name="email" type="email" autocomplete="email"></div></div>
+        <div class="field-row"><div class="field"><label for="iq-phone">Phone / WhatsApp <span>(optional)</span></label><input id="iq-phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="iq-facility">Hospital, clinic or lab</label><input id="iq-facility" name="facility" autocomplete="organization"></div></div>
+        <div class="field"><label for="iq-product">Equipment</label><select id="iq-product" name="product"></select></div>
+        <div class="field"><label for="iq-msg">Message</label><textarea id="iq-msg" name="message" rows="3" placeholder="Model, rotor or capacity, delivery city, timeline"></textarea></div>
+        <p class="iq-note mono" id="iqNote" role="status"></p>
+        <button class="btn btn-light" type="submit">Request quote</button>
+      </form>
+    </section>
+
+    <section class="zone-sec" aria-labelledby="zn-title">
+      <div class="newsletter"><div><h2 class="display" id="zn-title">New equipment, first.</h2><p>Product launches, catalogue updates and offers. No spam.</p></div>
+        <form class="nl-form" id="newsletter" novalidate><label class="sr-only" for="nl-email">Email address</label><input id="nl-email" type="email" placeholder="Your work email" autocomplete="email"><button class="btn btn-light" type="submit">Subscribe</button><p class="nl-note mono" id="nlNote" role="status"></p></form></div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button><address id="footerAddr" hidden></address></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field"><label for="q-cat">Category</label><select id="q-cat" name="category"></select></div>
+    <div class="field"><label for="q-msg">What do you need?</label><textarea id="q-msg" name="message" rows="3" placeholder="Equipment, quantity, delivery city"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<script>
+(function f() {
+  setTimeout(function() {
+    if (window.__afroReady) return;
+    if (document.readyState === "loading") return f();
+    document.documentElement.classList.add("no-webgl");
+    var p = document.getElementById("preloader");
+    if (p) p.remove();
+    document.body.classList.remove("loading");
+  }, 9e3);
+})();
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script>
+if (location.protocol === "file:") document.write('<script src="../js/images.js"><\/script>');
+</script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/script.js"></script>
+<script src="../js/films.js"></script>
+<script src="../js/fallback2d.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>

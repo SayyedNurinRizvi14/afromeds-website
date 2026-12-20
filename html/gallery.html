@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gallery — Afromeds</title>
+<meta name="description" content="A showroom of Afromeds equipment: 43 instruments and 91 real product photographs, by section.">
+<meta property="og:title" content="Gallery — Afromeds">
+<meta property="og:description" content="43 instruments, 91 photographs, one showroom.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/products/lab/lt-cwc101.webp">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/category.css">
+<link rel="stylesheet" href="../css/gallery.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+<script src="../js/products-data.js"></script>
+</head>
+<body class="page-category page-gallery">
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+
+document.documentElement.classList.add("fx-hold");
+
+setTimeout(function() {
+  document.documentElement.classList.remove("fx-hold");
+}, 5e3);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span></span><span></span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote data-cursor>Request a quote</button>
+</header>
+
+<main id="main">
+  <section class="gl-show" id="show" aria-labelledby="glTitle">
+    <div class="gl-sticky">
+      <div class="gl-copy">
+        <p class="eyebrow mono">Gallery · 43 instruments · 91 photographs</p>
+        <h1 class="gl-title" id="glTitle"><span>The</span><span><b class="grad">showroom.</b></span></h1>
+        <p class="gl-lede">Every instrument we supply, photographed as it is. Scroll to walk the aisle, or jump to a section.</p>
+      </div>
+      <nav class="gl-chips" id="glChips" aria-label="Jump to a section"><button type="button" class="gl-chip on" data-cat="all" data-cursor>All <span>43</span></button><button type="button" class="gl-chip" data-cat="lab" data-cursor>Laboratory <span>24</span></button><button type="button" class="gl-chip" data-cat="steril" data-cursor>Sterilization <span>4</span></button><button type="button" class="gl-chip" data-cat="cold" data-cursor>Cold chain <span>4</span></button><button type="button" class="gl-chip" data-cat="anal" data-cursor>Analytical <span>3</span></button><button type="button" class="gl-chip" data-cat="micro" data-cursor>Microscopy <span>4</span></button><button type="button" class="gl-chip" data-cat="diag" data-cursor>Diagnostics <span>4</span></button></nav>
+      <div class="gl-hud" id="glHud" aria-live="polite">
+        <p class="mono gl-hud-k"><span id="glN">01</span> / 43 · <span id="glSec"></span></p>
+        <h2 class="gl-hud-name" id="glName"></h2>
+        <p class="mono gl-hud-m" id="glModel"></p>
+        <div class="gl-hud-act">
+          <button class="btn btn-light btn-sm" type="button" id="glView" data-cursor>View photos</button>
+          <a class="btn btn-ghost btn-sm qv-book" id="glBook" href="singlecatalog.html" data-cursor>Catalogue book</a>
+        </div>
+      </div>
+      <div class="gl-bar" aria-hidden="true"><i id="glBar"></i></div>
+      <p class="gl-hint mono" aria-hidden="true">Scroll to walk · click an instrument</p>
+    </div>
+  </section>
+
+  <section class="gl-wall" id="photos" aria-labelledby="pwTitle">
+    <div class="gl-head">
+      <p class="eyebrow mono">All photographs</p>
+      <h2 class="display" id="pwTitle">91 photographs.<br><b class="grad">Nothing staged.</b></h2>
+      <nav class="gl-chips gl-chips-2" id="glChips2" aria-label="Filter photographs"><button type="button" class="gl-chip on" data-cat="all" data-cursor>All <span>43</span></button><button type="button" class="gl-chip" data-cat="lab" data-cursor>Laboratory <span>24</span></button><button type="button" class="gl-chip" data-cat="steril" data-cursor>Sterilization <span>4</span></button><button type="button" class="gl-chip" data-cat="cold" data-cursor>Cold chain <span>4</span></button><button type="button" class="gl-chip" data-cat="anal" data-cursor>Analytical <span>3</span></button><button type="button" class="gl-chip" data-cat="micro" data-cursor>Microscopy <span>4</span></button><button type="button" class="gl-chip" data-cat="diag" data-cursor>Diagnostics <span>4</span></button></nav>
+    </div>
+    <div class="gl-grid" id="glGrid"></div>
+  </section>
+
+  <section class="ct-help">
+    <div class="help-card">
+      <div><p class="eyebrow mono">Seen the one you need?</p>
+        <h2 class="display help-title">Ask for it,<br>at your <b class="grad">voltage.</b></h2></div>
+      <div class="help-actions">
+        <button class="btn btn-light btn-xl magnetic" type="button" data-quote data-cursor>Request a quote</button>
+        <a class="btn btn-ghost" href="#" data-whatsapp data-cursor>WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<dialog data-lenis-prevent class="gl-lb" id="glLb" aria-labelledby="lbName">
+  <div class="lb-in">
+    <div class="lb-stage">
+      <button class="lb-nav prev" type="button" id="lbPrev" aria-label="Previous photo">←</button>
+      <figure class="lb-fig"><img id="lbImg" alt=""></figure>
+      <button class="lb-nav next" type="button" id="lbNext" aria-label="Next photo">→</button>
+      <div class="lb-thumbs" id="lbThumbs" role="tablist" aria-label="Photos"></div>
+    </div>
+    <aside class="lb-side">
+      <button class="qv-close lb-close" type="button" id="lbClose" aria-label="Close">×</button>
+      <p class="mono lb-k" id="lbSec"></p>
+      <h2 class="lb-name" id="lbName"></h2>
+      <p class="mono lb-m" id="lbModel"></p>
+      <p class="lb-app" id="lbApp"></p>
+      <dl class="lb-specs" id="lbSpecs"></dl>
+      <div class="lb-act">
+        <button class="btn btn-light" type="button" id="lbQuote" data-cursor>Get quote</button>
+        <a class="btn btn-ghost qv-book" id="lbBook" href="singlecatalog.html" data-cursor>Catalogue book</a>
+      </div>
+      <p class="mono lb-count" id="lbCount"></p>
+    </aside>
+  </div>
+</dialog>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="q-volt">Voltage</label><select id="q-volt" name="voltage"><option value="">Not sure</option><option>100 V</option><option>110 V</option><option>115 V</option><option>120 V</option><option>220 V</option><option>230 V</option><option>240 V</option><option>415 V</option><option>480 V</option></select></div>
+      <div class="field"><label for="q-freq">Frequency</label><select id="q-freq" name="frequency"><option value="">Not sure</option><option>50 Hz</option><option>60 Hz</option></select></div>
+    </div>
+    <div class="field"><label for="q-msg">What do you need?</label><textarea id="q-msg" name="message" rows="3" placeholder="Equipment, quantity, delivery city"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<script>
+(function f() {
+  setTimeout(function() {
+    if (window.__afroReady) return;
+    if (document.readyState === "loading") return f();
+    document.documentElement.classList.add("no-webgl");
+    document.body.classList.add("ready");
+  }, 9e3);
+})();
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script>
+if (location.protocol === "file:") document.write('<script src="../js/images.js"><\/script><script src="../js/images-all.js"><\/script>');
+</script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/fallback2d.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>

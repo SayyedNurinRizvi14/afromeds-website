@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sign in — Afromeds</title>
+<meta name="description" content="Sign in to your Afromeds account to see your quotations, follow your orders and keep every datasheet and warranty in one place.">
+<meta property="og:title" content="Sign in — Afromeds">
+<meta property="og:description" content="Six sections, fifteen types, every instrument, from +134 °C to −86 °C.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/products/lab/lt-cwc101.webp">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/category.css">
+<link rel="stylesheet" href="../css/signin.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+<script src="../js/products-data.js"></script>
+</head>
+<body class="page-category page-signin">
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+
+document.documentElement.classList.add("fx-hold");
+
+setTimeout(function() {
+  document.documentElement.classList.remove("fx-hold");
+}, 5e3);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span></span><span></span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote data-cursor>Request a quote</button>
+</header>
+
+<main id="main">
+  <section class="si-hero" id="hero" aria-labelledby="siTitle">
+    <div class="si-copy">
+      <p class="eyebrow mono si-eyebrow"><span>Your account</span><span id="siState">Door locked</span></p>
+      <h1 class="si-title" id="siTitle"><span class="si-t1">Sign</span> <span class="si-t2"><b class="grad">in.</b></span></h1>
+      <p class="si-lede">Your quotations, orders and instrument papers, behind one door.</p>
+      <ol class="si-seals" aria-label="Sign-in progress">
+        <li data-k="0"><i aria-hidden="true"></i><span class="mono">01</span><b>Identity</b></li>
+        <li data-k="1"><i aria-hidden="true"></i><span class="mono">02</span><b>Verify</b></li>
+        <li data-k="2"><i aria-hidden="true"></i><span class="mono">03</span><b>Access</b></li>
+      </ol>
+
+      <form class="si-card" id="siForm" novalidate autocomplete="on">
+        <div class="si-tabs" role="tablist" aria-label="How to sign in">
+          <button class="si-tab on" type="button" role="tab" id="tabOtp" aria-selected="true" aria-controls="paneOtp" data-mode="otp" data-cursor>Mobile number</button>
+          <button class="si-tab" type="button" role="tab" id="tabPw" aria-selected="false" aria-controls="panePw" data-mode="pw" tabindex="-1" data-cursor>Email &amp; password</button>
+          <i class="si-ink" aria-hidden="true"></i>
+        </div>
+
+        <div class="si-pane" id="paneOtp" role="tabpanel" aria-labelledby="tabOtp">
+          <div class="field">
+            <label for="si-ph">Mobile number</label>
+            <div class="si-ph">
+              <select id="si-cc" name="cc" aria-label="Country code" autocomplete="tel-country-code"><option value="91" data-cc="IN">IN +91</option><option value="971" data-cc="AE">AE +971</option><option value="966" data-cc="SA">SA +966</option><option value="974" data-cc="QA">QA +974</option><option value="968" data-cc="OM">OM +968</option><option value="254" data-cc="KE">KE +254</option><option value="255" data-cc="TZ">TZ +255</option><option value="256" data-cc="UG">UG +256</option><option value="234" data-cc="NG">NG +234</option><option value="233" data-cc="GH">GH +233</option><option value="27" data-cc="ZA">ZA +27</option><option value="251" data-cc="ET">ET +251</option><option value="260" data-cc="ZM">ZM +260</option><option value="977" data-cc="NP">NP +977</option><option value="880" data-cc="BD">BD +880</option><option value="94" data-cc="LK">LK +94</option><option value="44" data-cc="GB">GB +44</option><option value="1" data-cc="US">US +1</option></select>
+              <input id="si-ph" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="98765 43210" maxlength="16" aria-describedby="siPhHint">
+              <span class="si-ok" aria-hidden="true"></span>
+            </div>
+          </div>
+          <p class="si-hint" id="siPhHint">We send a 6-digit code to this number by SMS or WhatsApp.</p>
+        </div>
+
+        <div class="si-pane" id="panePw" role="tabpanel" aria-labelledby="tabPw" hidden>
+          <div class="field">
+            <label for="si-em">Email</label>
+            <div class="si-in"><input id="si-em" name="email" type="email" autocomplete="username" placeholder="you@hospital.org" spellcheck="false"><span class="si-ok" aria-hidden="true"></span></div>
+          </div>
+          <div class="field">
+            <label for="si-pw">Password</label>
+            <div class="si-in"><input id="si-pw" name="password" type="password" autocomplete="current-password" minlength="6" placeholder="At least 6 characters">
+              <button class="si-eye mono" type="button" id="siEye" aria-label="Show password" aria-pressed="false" data-cursor>Show</button></div>
+          </div>
+          <div class="si-row">
+            <label class="si-check"><input type="checkbox" name="remember" id="si-rem" checked><span aria-hidden="true"></span>Keep me signed in</label>
+            <a class="si-link" href="forgotpassword.html" data-cursor>Forgot password?</a>
+          </div>
+        </div>
+
+        <p class="form-note mono si-note" id="siNote" role="status" aria-live="polite"></p>
+        <button class="btn btn-light btn-xl si-go magnetic" type="submit" id="siGo" data-cursor><span id="siGoTx">Send code</span><i aria-hidden="true">→</i></button>
+        <p class="si-or mono"><span>or</span></p>
+        <a class="btn btn-ghost si-help" id="siHelp" href="#" target="_blank" rel="noopener" data-cursor><i class="ft-ic wa" aria-hidden="true"></i>Trouble signing in? WhatsApp us</a>
+        <p class="si-new">New to Afromeds? <a href="signup.html" data-cursor>Create an account</a></p>
+      </form>
+      <p class="si-safe mono"><i aria-hidden="true"></i>Your number and email are used only to sign you in. We never share them.</p>
+    </div>
+    <div class="si-door" id="siDoor" aria-hidden="true">
+      <p class="si-door-cap mono"><span>Airlock · 01</span><span id="siRings">0 / 3 locked</span></p>
+    </div>
+  </section>
+
+  <section class="si-inside" id="inside" aria-labelledby="inTitle">
+    <div class="si-sticky">
+      <div class="si-chaps">
+        <p class="eyebrow mono">Behind the door</p>
+        <h2 class="display si-in-title" id="inTitle">One account.<br>Everything <b class="grad">on record.</b></h2>
+        <div class="si-chap-list">
+          <article class="si-chap on" data-c="0">
+            <span class="mono">Ring 01 · Quotations</span>
+            <h3>Every quotation, saved.</h3>
+            <p>Requests you send from any product page stay here with the model, voltage, quantity and our written reply, so you can compare and order later.</p>
+          </article>
+          <article class="si-chap" data-c="1">
+            <span class="mono">Ring 02 · Orders</span>
+            <h3>Orders you can follow.</h3>
+            <p>Dispatch, delivery, installation and staff training, step by step, with the person to call at each stage.</p>
+          </article>
+          <article class="si-chap" data-c="2">
+            <span class="mono">Ring 03 · Documents</span>
+            <h3>Papers in one place.</h3>
+            <p>Datasheets, manuals, warranty cards and invoices for every instrument you own, ready when an auditor asks.</p>
+          </article>
+        </div>
+        <div class="si-prog" aria-hidden="true"><i id="siProg"></i></div>
+      </div>
+      <div class="si-door2" id="siDoor2" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="ct-help si-band">
+    <div class="help-card">
+      <div><p class="eyebrow mono">First time here?</p>
+        <h2 class="display help-title">Open your own<br><b class="grad">airlock.</b></h2>
+        <p class="si-band-p">All it takes is a mobile number. Your quotes and orders start collecting from the first request.</p></div>
+      <div class="help-actions">
+        <a class="btn btn-light btn-xl magnetic" href="signup.html" data-cursor>Create an account</a>
+        <a class="btn btn-ghost" href="#hero" id="siBack" data-cursor>Back to sign in</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="q-volt">Voltage</label><select id="q-volt" name="voltage"><option value="">Not sure</option><option>100 V</option><option>110 V</option><option>115 V</option><option>120 V</option><option>220 V</option><option>230 V</option><option>240 V</option><option>415 V</option><option>480 V</option></select></div>
+      <div class="field"><label for="q-freq">Frequency</label><select id="q-freq" name="frequency"><option value="">Not sure</option><option>50 Hz</option><option>60 Hz</option></select></div>
+    </div>
+    <div class="field"><label for="q-msg">What do you need?</label><textarea id="q-msg" name="message" rows="3" placeholder="Equipment, quantity, delivery city"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<div class="si-flash" id="siFlash" aria-hidden="true"></div>
+<script>
+(function f() {
+  setTimeout(function() {
+    if (window.__afroReady) return;
+    if (document.readyState === "loading") return f();
+    document.documentElement.classList.add("no-webgl");
+    document.body.classList.add("ready");
+  }, 9e3);
+})();
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/signin.js"></script>
+<script src="../js/fallback2d.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My account — Afromeds</title>
+<meta name="description" content="Your Afromeds account: quotations, orders, documents and profile in one place.">
+<meta property="og:title" content="My account — Afromeds">
+<meta property="og:description" content="Six sections, fifteen types, every instrument, from +134 °C to −86 °C.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/products/lab/lt-cwc101.webp">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/category.css">
+<link rel="stylesheet" href="../css/signin.css">
+<link rel="stylesheet" href="../css/account.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+<script src="../js/products-data.js"></script>
+</head>
+<body class="page-category page-signin page-account">
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+
+document.documentElement.classList.add("fx-hold");
+
+setTimeout(function() {
+  document.documentElement.classList.remove("fx-hold");
+}, 5e3);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span></span><span></span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote data-cursor>Request a quote</button>
+</header>
+
+<main id="main">
+  <div class="ac-wrap">
+    <div class="ac-main">
+      <section class="ac-hello" id="hero" aria-labelledby="acTitle">
+        <p class="eyebrow mono si-eyebrow"><span>My account</span><span id="acFacility">Afromeds</span></p>
+        <h1 class="si-title ac-title" id="acTitle"><span class="si-t1" id="acHi">Welcome</span> <span class="si-t2"><b class="grad" id="acName">back.</b></span></h1>
+        <p class="si-lede" id="acLede">Your quotations, orders and instrument papers, in one place.</p>
+        <p class="ac-demo mono" id="acDemo"><i aria-hidden="true"></i>Example data. Your real quotations and orders appear here once the account service is connected.</p>
+        <ul class="ac-stats" id="acStats" aria-label="At a glance"></ul>
+      </section>
+
+      <div class="ac-tabs-bar" id="acBar">
+        <div class="ac-tabs" role="tablist" aria-label="Account sections"><button class="ac-tab on" type="button" role="tab" id="t-overview" aria-controls="p-overview" aria-selected="true" data-tab="overview" data-i="0" data-cursor><span class="mono">01</span>Overview<em id="n-overview"></em></button><button class="ac-tab" type="button" role="tab" id="t-quotes" aria-controls="p-quotes" aria-selected="false" data-tab="quotes" data-i="1" tabindex="-1" data-cursor><span class="mono">02</span>Quotations<em id="n-quotes"></em></button><button class="ac-tab" type="button" role="tab" id="t-orders" aria-controls="p-orders" aria-selected="false" data-tab="orders" data-i="2" tabindex="-1" data-cursor><span class="mono">03</span>Orders<em id="n-orders"></em></button><button class="ac-tab" type="button" role="tab" id="t-docs" aria-controls="p-docs" aria-selected="false" data-tab="docs" data-i="3" tabindex="-1" data-cursor><span class="mono">04</span>Documents<em id="n-docs"></em></button><button class="ac-tab" type="button" role="tab" id="t-profile" aria-controls="p-profile" aria-selected="false" data-tab="profile" data-i="4" tabindex="-1" data-cursor><span class="mono">05</span>Profile<em id="n-profile"></em></button><i class="ac-ink" aria-hidden="true"></i></div>
+      </div>
+
+      <section class="ac-panel on" id="p-overview" role="tabpanel" aria-labelledby="t-overview" tabindex="0">
+        <div class="ac-grid2">
+          <article class="ac-box ac-track-box"><header><p class="mono">Order in progress</p><a class="si-link" href="#" data-go="orders" data-cursor>All orders</a></header><div id="ovOrder"></div></article>
+          <article class="ac-box"><header><p class="mono">Quick actions</p></header>
+            <div class="ac-actions">
+              <button class="ac-act" type="button" data-quote data-cursor><b>Request a quote</b><span>Any instrument, with your voltage</span><i aria-hidden="true">→</i></button>
+              <a class="ac-act" href="allproduct.html" data-cursor><b>Browse equipment</b><span>43 instruments, 6 ranges</span><i aria-hidden="true">→</i></a>
+              <a class="ac-act" href="allcatalog.html" data-cursor><b>Open the catalogues</b><span>Every datasheet, page by page</span><i aria-hidden="true">→</i></a>
+              <a class="ac-act" href="#" data-whatsapp data-cursor><b>WhatsApp your account manager</b><span>+91 83568 99033</span><i aria-hidden="true">→</i></a>
+            </div></article>
+        </div>
+        <article class="ac-box"><header><p class="mono">Latest quotations</p><a class="si-link" href="#" data-go="quotes" data-cursor>All quotations</a></header><div class="ac-list" id="ovQuotes"></div></article>
+      </section>
+
+      <section class="ac-panel" id="p-quotes" role="tabpanel" aria-labelledby="t-quotes" tabindex="0" hidden>
+        <div class="ac-panel-head"><h2 class="display">Quotations</h2>
+          <div class="ac-filter" role="group" aria-label="Filter quotations"><button class="on" type="button" data-f="all" data-cursor>All</button><button type="button" data-f="quoted" data-cursor>Quoted</button><button type="button" data-f="waiting" data-cursor>Awaiting reply</button><button type="button" data-f="ordered" data-cursor>Ordered</button></div></div>
+        <div class="ac-list" id="qList"></div>
+      </section>
+
+      <section class="ac-panel" id="p-orders" role="tabpanel" aria-labelledby="t-orders" tabindex="0" hidden>
+        <div class="ac-panel-head"><h2 class="display">Orders</h2></div>
+        <div id="oList" class="ac-orders"></div>
+      </section>
+
+      <section class="ac-panel" id="p-docs" role="tabpanel" aria-labelledby="t-docs" tabindex="0" hidden>
+        <div class="ac-panel-head"><h2 class="display">Documents</h2><p class="ac-sub">Datasheets open as the catalogue book. Warranty cards and invoices are added when an order is delivered.</p></div>
+        <div class="ac-docs" id="dList"></div>
+      </section>
+
+      <section class="ac-panel" id="p-profile" role="tabpanel" aria-labelledby="t-profile" tabindex="0" hidden>
+        <div class="ac-panel-head"><h2 class="display">Profile</h2></div>
+        <form class="si-card ac-profile" id="pfForm" novalidate autocomplete="on">
+          <div class="ac-pf-grid">
+            <div class="field"><label for="pf-name">Full name</label><div class="si-in"><input id="pf-name" name="name" autocomplete="name"></div></div>
+            <div class="field"><label for="pf-org">Facility</label><div class="si-in"><input id="pf-org" name="facility" autocomplete="organization"></div></div>
+            <div class="field"><label for="pf-ph">Mobile <span>(confirmed)</span></label><div class="si-in"><input id="pf-ph" name="phone" type="tel" readonly></div></div>
+            <div class="field"><label for="pf-em">Email</label><div class="si-in"><input id="pf-em" name="email" type="email" autocomplete="email"></div></div>
+            <div class="field"><label for="pf-city">City</label><div class="si-in"><input id="pf-city" name="city" autocomplete="address-level2"></div></div>
+            <div class="field"><label for="pf-volt">Usual power at site</label><div class="si-in"><select id="pf-volt" name="voltage" class="ac-sel"><option value="">Not set</option><option>220–240 V · 50 Hz</option><option>110–120 V · 60 Hz</option><option>220 V · 60 Hz</option><option>380–415 V · 50 Hz (three phase)</option></select></div></div>
+            <div class="field ac-wide"><label for="pf-addr">Delivery address</label><div class="si-in"><textarea id="pf-addr" name="address" rows="3" autocomplete="street-address" placeholder="Building, street, area, PIN code"></textarea></div></div>
+          </div>
+          <p class="form-note mono si-note" id="pfNote" role="status" aria-live="polite"></p>
+          <div class="ac-pf-act"><button class="btn btn-light" type="submit" data-cursor>Save changes</button><a class="btn btn-ghost" href="forgotpassword.html?step=new" data-cursor>Change password</a><button class="btn btn-ghost ac-out" type="button" id="acOut" data-cursor>Sign out</button></div>
+        </form>
+      </section>
+    </div>
+
+    <aside class="ac-side" aria-hidden="true">
+      <div class="ac-stage" id="acStage"><p class="si-door-cap mono"><span>Projector · Afromeds</span><span id="acHolo">Overview</span></p></div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="q-volt">Voltage</label><select id="q-volt" name="voltage"><option value="">Not sure</option><option>100 V</option><option>110 V</option><option>115 V</option><option>120 V</option><option>220 V</option><option>230 V</option><option>240 V</option><option>415 V</option><option>480 V</option></select></div>
+      <div class="field"><label for="q-freq">Frequency</label><select id="q-freq" name="frequency"><option value="">Not sure</option><option>50 Hz</option><option>60 Hz</option></select></div>
+    </div>
+    <div class="field"><label for="q-msg">What do you need?</label><textarea id="q-msg" name="message" rows="3" placeholder="Equipment, quantity, delivery city"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<div class="si-flash" id="siFlash" aria-hidden="true"></div>
+<script>
+(function f() {
+  setTimeout(function() {
+    if (window.__afroReady) return;
+    if (document.readyState === "loading") return f();
+    document.documentElement.classList.add("no-webgl");
+    document.body.classList.add("ready");
+  }, 9e3);
+})();
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/account.js"></script>
+<script src="../js/fallback2d.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>

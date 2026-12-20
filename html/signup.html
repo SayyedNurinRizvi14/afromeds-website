@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Create an account — Afromeds</title>
+<meta name="description" content="Create your Afromeds account to save quotations, follow orders and keep every datasheet and warranty for your hospital, clinic or laboratory in one place.">
+<meta property="og:title" content="Create an account — Afromeds">
+<meta property="og:description" content="Six sections, fifteen types, every instrument, from +134 °C to −86 °C.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/products/lab/lt-cwc101.webp">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/category.css">
+<link rel="stylesheet" href="../css/signin.css">
+<link rel="stylesheet" href="../css/signup.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+<script src="../js/products-data.js"></script>
+</head>
+<body class="page-category page-signin page-signup">
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+
+document.documentElement.classList.add("fx-hold");
+
+setTimeout(function() {
+  document.documentElement.classList.remove("fx-hold");
+}, 5e3);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span></span><span></span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote data-cursor>Request a quote</button>
+</header>
+
+<main id="main">
+  <section class="su-hero" id="hero" aria-labelledby="suTitle">
+    <div class="su-copy">
+      <p class="eyebrow mono si-eyebrow"><span>New account</span><span id="suState">0 of 5 ready</span></p>
+      <h1 class="si-title su-title" id="suTitle"><span class="si-t1">Create</span> <span class="si-t2"><b class="grad">account.</b></span></h1>
+      <p class="si-lede">One account for every quotation, order and instrument paper your team needs. It takes about a minute.</p>
+      <ol class="si-seals su-seals" aria-label="Steps">
+        <li data-k="0"><i aria-hidden="true"></i><b>Name</b></li>
+        <li data-k="1"><i aria-hidden="true"></i><b>Facility</b></li>
+        <li data-k="2"><i aria-hidden="true"></i><b>Mobile</b></li>
+        <li data-k="3"><i aria-hidden="true"></i><b>Email</b></li>
+        <li data-k="4"><i aria-hidden="true"></i><b>Password</b></li>
+      </ol>
+
+      <form class="si-card su-card" id="suForm" novalidate autocomplete="on">
+        <div class="su-grid">
+          <div class="field su-wide">
+            <label for="su-name">Full name</label>
+            <div class="si-in"><input id="su-name" name="name" autocomplete="name" placeholder="Dr. Priya Sharma" data-step="0"><span class="si-ok" aria-hidden="true"></span></div>
+          </div>
+          <div class="field">
+            <label for="su-type">Facility type</label>
+            <div class="si-in su-sel"><select id="su-type" name="facilityType" data-step="1"><option value="">Choose one</option><option>Hospital</option><option>Clinic or nursing home</option><option>Diagnostic or pathology lab</option><option>Blood bank</option><option>Research laboratory</option><option>College or university</option><option>Pharma or biotech company</option><option>Dealer or distributor</option><option>Other</option></select></div>
+          </div>
+          <div class="field">
+            <label for="su-org">Facility name</label>
+            <div class="si-in"><input id="su-org" name="facility" autocomplete="organization" placeholder="City Diagnostics" data-step="1"><span class="si-ok" aria-hidden="true"></span></div>
+          </div>
+          <div class="field su-wide">
+            <label for="su-ph">Mobile number <span>(we send a code to confirm it)</span></label>
+            <div class="si-ph">
+              <select id="su-cc" name="cc" aria-label="Country code" autocomplete="tel-country-code"><option value="91">IN +91</option><option value="971">AE +971</option><option value="966">SA +966</option><option value="974">QA +974</option><option value="968">OM +968</option><option value="254">KE +254</option><option value="255">TZ +255</option><option value="256">UG +256</option><option value="234">NG +234</option><option value="233">GH +233</option><option value="27">ZA +27</option><option value="251">ET +251</option><option value="260">ZM +260</option><option value="977">NP +977</option><option value="880">BD +880</option><option value="94">LK +94</option><option value="44">GB +44</option><option value="1">US +1</option></select>
+              <input id="su-ph" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="98765 43210" maxlength="16" data-step="2">
+              <span class="si-ok" aria-hidden="true"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="su-em">Work email</label>
+            <div class="si-in"><input id="su-em" name="email" type="email" autocomplete="email" placeholder="you@hospital.org" spellcheck="false" data-step="3"><span class="si-ok" aria-hidden="true"></span></div>
+          </div>
+          <div class="field">
+            <label for="su-city">City</label>
+            <div class="si-in"><input id="su-city" name="city" autocomplete="address-level2" placeholder="Mumbai"></div>
+          </div>
+          <div class="field su-wide">
+            <label for="su-pw">Create a password</label>
+            <div class="si-in"><input id="su-pw" name="password" type="password" autocomplete="new-password" placeholder="8 or more characters" data-step="4" aria-describedby="suMeterTx">
+              <button class="si-eye mono" type="button" id="suEye" aria-label="Show password" aria-pressed="false" data-cursor>Show</button></div>
+            <div class="su-meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <p class="su-meter-tx mono" id="suMeterTx">Use 8 or more characters with letters and numbers.</p>
+          </div>
+        </div>
+        <label class="si-check su-terms"><input type="checkbox" name="terms" id="su-terms"><span aria-hidden="true"></span><em>I agree to the <a href="termsandconditions.html" target="_blank" data-cursor>terms</a> and the <a href="privacypolicy.html" target="_blank" data-cursor>privacy policy</a>.</em></label>
+        <label class="si-check"><input type="checkbox" name="updates" id="su-news" checked><span aria-hidden="true"></span><em>Send me new equipment and catalogue updates on WhatsApp.</em></label>
+        <p class="form-note mono si-note" id="suNote" role="status" aria-live="polite"></p>
+        <button class="btn btn-light btn-xl si-go" type="submit" id="suGo" data-cursor><span id="suGoTx">Create account</span><i aria-hidden="true">→</i></button>
+        <p class="si-new">Already have an account? <a href="signin.html" data-cursor>Sign in</a></p>
+      </form>
+      <p class="si-safe mono"><i aria-hidden="true"></i>Your details are used for your quotations and orders only. We never share or sell them.</p>
+    </div>
+    <div class="su-stage-wrap"><div class="su-stage" id="suStage" aria-hidden="true">
+      <p class="si-door-cap mono"><span>Sample rack · 05</span><span id="suTubes">0 / 5 filled</span></p>
+    </div></div>
+  </section>
+
+  <section class="si-inside su-inside" id="inside" aria-labelledby="inTitle">
+    <div class="si-sticky">
+      <div class="si-chaps">
+        <p class="eyebrow mono">After you sign up</p>
+        <h2 class="display si-in-title" id="inTitle">Three turns<br>to your <b class="grad">first order.</b></h2>
+        <div class="si-chap-list">
+          <article class="si-chap on" data-c="0">
+            <span class="mono">Turn 01 · Confirm</span>
+            <h3>Confirm your number.</h3>
+            <p>A 6-digit code arrives by SMS or WhatsApp. Enter it once and your account is live.</p>
+          </article>
+          <article class="si-chap" data-c="1">
+            <span class="mono">Turn 02 · Quote</span>
+            <h3>Ask for your first quote.</h3>
+            <p>Pick an instrument, add your voltage and quantity, and the written quotation lands in your account.</p>
+          </article>
+          <article class="si-chap" data-c="2">
+            <span class="mono">Turn 03 · Order</span>
+            <h3>Order, install, keep the papers.</h3>
+            <p>Follow delivery and installation, then keep the datasheets, warranty and invoices for every instrument together.</p>
+          </article>
+        </div>
+        <div class="si-prog" aria-hidden="true"><i id="siProg"></i></div>
+      </div>
+      <div class="si-door2" id="suStage2" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="ct-help si-band">
+    <div class="help-card">
+      <div><p class="eyebrow mono">Buying for a team?</p>
+        <h2 class="display help-title">One account per<br><b class="grad">facility.</b></h2>
+        <p class="si-band-p">Purchase, lab and biomedical staff can share one account. Tell us and we add your colleagues for you.</p></div>
+      <div class="help-actions">
+        <a class="btn btn-light btn-xl magnetic" href="#hero" id="suBack" data-cursor>Create the account</a>
+        <a class="btn btn-ghost" href="#" data-whatsapp data-cursor>Ask on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="q-volt">Voltage</label><select id="q-volt" name="voltage"><option value="">Not sure</option><option>100 V</option><option>110 V</option><option>115 V</option><option>120 V</option><option>220 V</option><option>230 V</option><option>240 V</option><option>415 V</option><option>480 V</option></select></div>
+      <div class="field"><label for="q-freq">Frequency</label><select id="q-freq" name="frequency"><option value="">Not sure</option><option>50 Hz</option><option>60 Hz</option></select></div>
+    </div>
+    <div class="field"><label for="q-msg">What do you need?</label><textarea id="q-msg" name="message" rows="3" placeholder="Equipment, quantity, delivery city"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<div class="si-flash" id="siFlash" aria-hidden="true"></div>
+<script>
+(function f() {
+  setTimeout(function() {
+    if (window.__afroReady) return;
+    if (document.readyState === "loading") return f();
+    document.documentElement.classList.add("no-webgl");
+    document.body.classList.add("ready");
+  }, 9e3);
+})();
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/signup.js"></script>
+<script src="../js/fallback2d.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>

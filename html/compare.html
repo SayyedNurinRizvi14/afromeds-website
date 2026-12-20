@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Compare Equipment — Afromeds</title>
+<meta name="description" content="Compare up to three Afromeds laboratory instruments side by side, specification by specification, and request one quote for all of them.">
+<meta property="og:title" content="Compare Equipment — Afromeds">
+<meta property="og:description" content="Side-by-side specifications for centrifuges, incubators, water baths and balances.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/compare.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/Flip.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+<script src="../js/category-data.js"></script>
+<script src="../js/products-data.js"></script>
+<script>
+(function() {
+  var C = window.CATEGORY, A = window.ALLP;
+  if (!C || !A) return;
+  A.categories.forEach(function(c) {
+    c.subs.forEach(function(s) {
+      if (!C.subs.some(function(x) {
+        return x.id === s.id;
+      })) C.subs.push({
+        id: s.id,
+        name: s.name
+      });
+    });
+  });
+  A.products.forEach(function(p, i) {
+    if (C.products.some(function(x) {
+      return x.id === p.id;
+    })) return;
+    C.products.push({
+      id: p.id,
+      name: p.name,
+      sub: p.sub,
+      file: p.images[0],
+      specs: p.specs,
+      href: p.href || "#",
+      order: 100 + i,
+      variant: p.model
+    });
+  });
+})();
+</script>
+</head>
+<body class="page-compare">
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+
+document.documentElement.classList.add("fx-hold");
+
+setTimeout(function() {
+  document.documentElement.classList.remove("fx-hold");
+}, 5e3);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span></span><span></span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+<div class="nav-fade" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote-all data-cursor>Quote all</button>
+</header>
+
+<div class="stage-ui" aria-hidden="true">
+  <div class="podium-tags" id="podiumTags"></div>
+  <div class="stage-legend">
+    <span class="mono">Height shows</span>
+    <b id="metricName">Maximum speed</b>
+    <span class="mono metric-hint" id="metricHint">Scroll the table or hover a row</span>
+  </div>
+</div>
+
+<main id="main" class="cmp-main">
+  <section class="cmp-head">
+    <p class="eyebrow mono">Compare · Laboratory</p>
+    <h1 class="cmp-title"><span>Side by</span><span><b class="grad">side.</b></span></h1>
+    <p class="cmp-lede">Up to three instruments, every figure from the datasheet. The podiums rise with the specification you are reading.</p>
+    <div class="slots" id="slots"></div>
+    <div class="cmp-tools">
+      <label class="toggle"><input type="checkbox" id="diffOnly"><span class="track" aria-hidden="true"><span></span></span><span>Only show differences</span></label>
+      <button class="btn btn-ghost btn-sm" type="button" id="openPicker" data-cursor>Change products</button>
+    </div>
+  </section>
+
+  <section class="cmp-table-wrap" aria-label="Specifications">
+    <div class="cmp-scope">
+    <div class="sticky-heads" id="stickyHeads" aria-hidden="true"></div>
+    <div class="table-scroll">
+      <table class="cmp-table" id="cmpTable">
+        <caption class="sr-only">Specification comparison</caption>
+        <thead id="thead"></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    </div>
+    <p class="cmp-note mono">Figures from the manufacturer’s datasheets. Confirm the exact configuration in your quote.</p>
+  </section>
+
+  <section class="cmp-cta">
+    <div class="cta-card">
+      <div>
+        <p class="eyebrow mono">Ready to decide?</p>
+        <h2 class="display cta-title">One request.<br>All three <b class="grad">quoted.</b></h2>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-light btn-xl magnetic" type="button" data-quote-all data-cursor>Quote all selected</button>
+        <a class="btn btn-ghost" href="category.html" data-cursor>Back to catalogue</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<dialog data-lenis-prevent class="picker" id="picker" aria-labelledby="pickerTitle">
+  <div class="picker-head">
+    <div><h2 class="display" id="pickerTitle">Choose up to 3</h2><p class="mono" id="pickerCount"></p></div>
+    <button class="quote-close" type="button" id="pickerClose" aria-label="Close">×</button>
+  </div>
+  <div class="picker-body" id="pickerBody"></div>
+  <div class="picker-foot"><button class="btn btn-light" type="button" id="pickerDone">Compare selected</button></div>
+</dialog>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field"><label for="q-msg">Products and quantities</label><textarea id="q-msg" name="message" rows="4"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<script>
+(function f() {
+  setTimeout(function() {
+    if (window.__afroReady) return;
+    if (document.readyState === "loading") return f();
+    document.documentElement.classList.add("no-webgl");
+    document.body.classList.add("ready");
+  }, 9e3);
+})();
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script>
+if (location.protocol === "file:") document.write('<script src="../js/images.js"><\/script><script src="../js/images-sub.js"><\/script><script src="../js/images-all-full.js"><\/script>');
+</script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/compare.js"></script>
+<script src="../js/fallback2d.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>

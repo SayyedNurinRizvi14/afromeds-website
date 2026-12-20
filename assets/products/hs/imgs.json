@@ -1,0 +1,170 @@
+{
+ "lt-hc101": [
+  {
+   "file": "lt-hc101-1.webp",
+   "cut": true,
+   "w": 1100,
+   "h": 739
+  },
+  {
+   "file": "lt-hc101-2.webp",
+   "cut": true,
+   "w": 660,
+   "h": 1100
+  }
+ ],
+ "lt-hc102": [
+  {
+   "file": "lt-hc102-1.webp",
+   "cut": true,
+   "w": 1100,
+   "h": 739
+  },
+  {
+   "file": "lt-hc102-2.webp",
+   "cut": true,
+   "w": 660,
+   "h": 1100
+  }
+ ],
+ "lt-hc103": [
+  {
+   "file": "lt-hc103-1.webp",
+   "cut": true,
+   "w": 1100,
+   "h": 791
+  }
+ ],
+ "lt-hc104": [
+  {
+   "file": "lt-hc104-1.webp",
+   "cut": true,
+   "w": 1100,
+   "h": 791
+  }
+ ],
+ "lt-hc301": [
+  {
+   "file": "lt-hc301-1.webp",
+   "cut": true,
+   "w": 1100,
+   "h": 909
+  },
+  {
+   "file": "lt-hc301-2.webp",
+   "cut": true,
+   "w": 671,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc301-3.webp",
+   "cut": true,
+   "w": 878,
+   "h": 1100
+  }
+ ],
+ "lt-hc302": [
+  {
+   "file": "lt-hc302-1.webp",
+   "cut": true,
+   "w": 745,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc302-2.webp",
+   "cut": true,
+   "w": 907,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc302-3.webp",
+   "cut": true,
+   "w": 916,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc302-4.webp",
+   "cut": true,
+   "w": 737,
+   "h": 1100
+  }
+ ],
+ "lt-hc303": [
+  {
+   "file": "lt-hc303-1.webp",
+   "cut": true,
+   "w": 745,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc303-2.webp",
+   "cut": true,
+   "w": 737,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc303-3.webp",
+   "cut": true,
+   "w": 916,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc303-4.webp",
+   "cut": true,
+   "w": 907,
+   "h": 1100
+  }
+ ],
+ "lt-hc304": [
+  {
+   "file": "lt-hc304-1.webp",
+   "cut": true,
+   "w": 745,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc304-2.webp",
+   "cut": true,
+   "w": 737,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc304-3.webp",
+   "cut": true,
+   "w": 916,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc304-4.webp",
+   "cut": true,
+   "w": 907,
+   "h": 1100
+  }
+ ],
+ "lt-hc305": [
+  {
+   "file": "lt-hc305-1.webp",
+   "cut": true,
+   "w": 745,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc305-2.webp",
+   "cut": true,
+   "w": 907,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc305-3.webp",
+   "cut": true,
+   "w": 916,
+   "h": 1100
+  },
+  {
+   "file": "lt-hc305-4.webp",
+   "cut": true,
+   "w": 737,
+   "h": 1100
+  }
+ ]
+}

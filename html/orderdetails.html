@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Order details — Afromeds</title>
+<meta name="description" content="Follow your Afromeds order from request to installation: quotation, dispatch, delivery and training, with every document in one place.">
+<meta property="og:title" content="Order details — Afromeds">
+<meta property="og:description" content="Six sections, fifteen types, every instrument, from +134 °C to −86 °C.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/products/lab/lt-cwc101.webp">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/category.css">
+<link rel="stylesheet" href="../css/signin.css">
+<link rel="stylesheet" href="../css/cart.css">
+<link rel="stylesheet" href="../css/orderd.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+<script src="../js/products-data.js"></script>
+</head>
+<body class="page-category page-signin page-cart page-orderd">
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+
+document.documentElement.classList.add("fx-hold");
+
+setTimeout(function() {
+  document.documentElement.classList.remove("fx-hold");
+}, 5e3);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span></span><span></span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote data-cursor>Request a quote</button>
+</header>
+
+<main id="main">
+  <section class="od-hero" id="hero" aria-labelledby="odTitle">
+    <div class="od-copy">
+      <nav class="od-crumb mono" aria-label="Breadcrumb"><a href="myaccount.html#orders" data-cursor>My account</a><span>/</span><span>Orders</span></nav>
+      <p class="eyebrow mono si-eyebrow"><span id="odKind">Order</span><span id="odStatus">—</span></p>
+      <h1 class="si-title od-title" id="odTitle"><span class="si-t1" id="odT1">Order</span> <span class="si-t2"><b class="grad" id="odRef">—</b></span></h1>
+      <p class="si-lede" id="odLede"></p>
+      <p class="ac-demo od-demo mono" id="odDemo" hidden><i aria-hidden="true"></i>Example data. Your real orders appear here once the account service is connected.</p>
+      <ul class="od-facts" id="odFacts"></ul>
+      <div class="od-cta"><a class="btn btn-light magnetic" id="odWa" href="#" target="_blank" rel="noopener" data-cursor><i class="ft-ic wa" aria-hidden="true"></i>Ask about this order</a><a class="btn btn-ghost" href="#track" data-cursor>Follow the route ↓</a></div>
+    </div>
+  </section>
+
+  <section class="od-track" id="track" aria-labelledby="trTitle">
+    <div class="od-track-head"><p class="eyebrow mono">The route</p><h2 class="display" id="trTitle">From request<br>to <b class="grad">running.</b></h2></div>
+    <ol class="od-stops" id="odStops"></ol>
+  </section>
+
+  <section class="od-grid" aria-label="Order contents">
+    <article class="si-card od-box"><p class="eyebrow mono">Instruments</p><ul class="ty-items od-items" id="odItems"></ul></article>
+    <article class="si-card od-box"><p class="eyebrow mono">Delivery</p><dl class="ct-dl" id="odDel"></dl></article>
+    <article class="si-card od-box"><p class="eyebrow mono">Documents</p><ul class="od-docs" id="odDocs"></ul></article>
+    <article class="si-card od-box od-help"><p class="eyebrow mono">Need something changed?</p><p>Quantities, voltage, delivery date or address can change until dispatch. Message us with the order number.</p>
+      <div class="od-help-act"><a class="btn btn-light btn-sm" id="odWa2" href="#" target="_blank" rel="noopener" data-cursor>WhatsApp +91 83568 99033</a><a class="btn btn-ghost btn-sm" href="tel:+918108057319" data-cursor>Call +91 81080 57319</a><button class="btn btn-ghost btn-sm" type="button" id="odPrint" data-cursor>Print</button></div></article>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="q-volt">Voltage</label><select id="q-volt" name="voltage"><option value="">Not sure</option><option>100 V</option><option>110 V</option><option>115 V</option><option>120 V</option><option>220 V</option><option>230 V</option><option>240 V</option><option>415 V</option><option>480 V</option></select></div>
+      <div class="field"><label for="q-freq">Frequency</label><select id="q-freq" name="frequency"><option value="">Not sure</option><option>50 Hz</option><option>60 Hz</option></select></div>
+    </div>
+    <div class="field"><label for="q-msg">What do you need?</label><textarea id="q-msg" name="message" rows="3" placeholder="Equipment, quantity, delivery city"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<script>
+(function f() {
+  setTimeout(function() {
+    if (window.__afroReady) return;
+    if (document.readyState === "loading") return f();
+    document.documentElement.classList.add("no-webgl");
+    document.body.classList.add("ready");
+  }, 9e3);
+})();
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/orderd.js"></script>
+<script src="../js/fallback2d.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>

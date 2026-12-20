@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>All sections — Afromeds</title>
+<meta name="description" content="Every Afromeds section in one place: laboratory, sterilization, cold chain, analytical, microscopy and diagnostics equipment, with every type and instrument.">
+<meta property="og:title" content="All sections — Afromeds">
+<meta property="og:description" content="Six sections, fifteen types, every instrument, from +134 °C to −86 °C.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/products/lab/lt-cwc101.webp">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/category.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+<script src="../js/products-data.js"></script>
+</head>
+<body class="page-category page-section">
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+
+document.documentElement.classList.add("fx-hold");
+
+setTimeout(function() {
+  document.documentElement.classList.remove("fx-hold");
+}, 5e3);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span></span><span></span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote data-cursor>Request a quote</button>
+</header>
+
+<main id="main">
+  <section class="sx-hero" id="hero" aria-labelledby="sxTitle">
+    <div class="sx-sticky">
+      <div class="sx-copy">
+        <p class="eyebrow mono">All sections · <span id="sxN">6</span> sections · <span id="sxT">15</span> types · <span id="sxP">43</span> instruments</p>
+        <h1 class="sx-title" id="sxTitle"><span>Six sections.</span><span>Every <b class="grad">instrument.</b></span></h1>
+        <p class="sx-lede">From the centrifuge on the bench to the freezer at −86 °C, every Afromeds instrument belongs to one of six sections. Pick one, or keep scrolling and walk through all six.</p>
+        <div class="cta-row">
+          <a class="btn btn-light magnetic" href="#journey" id="sxWalk" data-cursor>Walk the sections</a>
+          <button class="btn btn-ghost" type="button" data-quote data-cursor>Request a quote</button>
+        </div>
+      </div>
+      <ol class="sx-index" id="sxIndex" aria-label="Sections"></ol>
+      <p class="sx-label" id="sxLabel" aria-hidden="true"><span class="mono" id="sxLabelSub"></span><b id="sxLabelName"></b><i class="mono">Click a section to enter</i></p>
+    </div>
+  </section>
+
+  <section class="sx-journey" id="journey" aria-label="The six sections">
+    <div class="sx-jsticky">
+      <div class="sx-chapters" id="sxChapters"></div>
+      <nav class="sx-rail" id="sxRail" aria-label="Go to a section"></nav>
+      <p class="sx-hud mono" aria-hidden="true"><span id="sxHudN">01</span> / 06 · <span id="sxHudName">Laboratory</span></p>
+      <div class="sx-jbar" aria-hidden="true"><i id="sxJbar"></i></div>
+    </div>
+  </section>
+
+  <section class="sx-temp" id="temp" aria-labelledby="tpTitle">
+    <div class="tp-sticky">
+      <div class="tp-head">
+        <p class="eyebrow mono">Temperature span</p>
+        <h2 class="display" id="tpTitle">From +134 °C<br>to <b class="grad">−86 °C.</b></h2>
+        <p class="tp-lede">220 degrees between the hottest and the coldest instrument we supply. Each one holds its temperature to a fraction of a degree, so the sample, the culture or the bag of blood comes out the way it went in.</p>
+      </div>
+      <div class="tp-read" aria-hidden="true"><b id="tpNow">+134</b><span>°C</span><i class="mono" id="tpWhat"></i></div>
+      <div class="tp-view"><ol class="tp-track" id="tpTrack"></ol></div>
+    </div>
+  </section>
+
+  <section class="sx-types" id="types" aria-labelledby="tyTitle">
+    <div class="ty-head">
+      <p class="eyebrow mono">A–Z of every type</p>
+      <h2 class="display" id="tyTitle">Fifteen types.<br>One <b class="grad">quote.</b></h2>
+      <p class="ty-lede">Every type we carry, with how many models it has. Open one to see them side by side, or put several in one request.</p>
+    </div>
+    <div class="ty-filter" id="tyFilter" role="group" aria-label="Show types from"></div>
+    <div class="ty-grid" id="tyGrid"></div>
+  </section>
+
+  <section class="sx-std" aria-labelledby="stTitle">
+    <div class="st-head"><p class="eyebrow mono">With every section</p><h2 class="display" id="stTitle">Specified, matched,<br><b class="grad">supported.</b></h2></div>
+    <ol class="st-list">
+      <li><span class="mono">01</span><b>Datasheet catalogues</b><p>Every range has a catalogue built from the manufacturer’s datasheets. Read it page by page or have the PDF sent.</p><a class="st-link" href="allcatalog.html">Open the catalogues</a></li>
+      <li><span class="mono">02</span><b>Side-by-side comparison</b><p>Put up to three instruments next to each other and see every figure from the datasheet, row by row.</p><a class="st-link" href="compare.html">Compare products</a></li>
+      <li><span class="mono">03</span><b>Your voltage, your frequency</b><p>Tell us 100 to 480 V and 50 or 60 Hz in the quote, and we specify the instrument for the power you have.</p><button class="st-link" type="button" data-quote data-cursor>Add it to a quote</button></li>
+      <li><span class="mono">04</span><b>Installed and supported</b><p>Delivered, installed and checked on site before handover, with training for your staff and service after the sale.</p><a class="st-link" href="#" data-whatsapp>Talk to us</a></li>
+    </ol>
+  </section>
+
+  <section class="ct-help">
+    <div class="help-card">
+      <div><p class="eyebrow mono">Not sure which section?</p>
+        <h2 class="display help-title">Tell us the work.<br>We’ll find the <b class="grad">section.</b></h2></div>
+      <div class="help-actions">
+        <button class="btn btn-light btn-xl magnetic" type="button" data-quote data-product="Help me choose the right section" data-cursor>Ask an expert</button>
+        <a class="btn btn-ghost" href="#" data-whatsapp data-cursor>WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="q-volt">Voltage</label><select id="q-volt" name="voltage"><option value="">Not sure</option><option>100 V</option><option>110 V</option><option>115 V</option><option>120 V</option><option>220 V</option><option>230 V</option><option>240 V</option><option>415 V</option><option>480 V</option></select></div>
+      <div class="field"><label for="q-freq">Frequency</label><select id="q-freq" name="frequency"><option value="">Not sure</option><option>50 Hz</option><option>60 Hz</option></select></div>
+    </div>
+    <div class="field"><label for="q-msg">What do you need?</label><textarea id="q-msg" name="message" rows="3" placeholder="Equipment, quantity, delivery city"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<script>
+(function f() {
+  setTimeout(function() {
+    if (window.__afroReady) return;
+    if (document.readyState === "loading") return f();
+    document.documentElement.classList.add("no-webgl");
+    document.body.classList.add("ready");
+  }, 9e3);
+})();
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script>
+if (location.protocol === "file:") document.write('<script src="../js/images.js"><\/script><script src="../js/images-all.js"><\/script>');
+</script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/section.js"></script>
+<script src="../js/fallback2d.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>

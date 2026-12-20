@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Checkout — Afromeds</title>
+<meta name="description" content="Confirm contact, delivery and billing details for your Afromeds order. You receive a written quotation before anything is paid.">
+<meta property="og:title" content="Checkout — Afromeds">
+<meta property="og:description" content="Six sections, fifteen types, every instrument, from +134 °C to −86 °C.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/products/lab/lt-cwc101.webp">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/category.css">
+<link rel="stylesheet" href="../css/signin.css">
+<link rel="stylesheet" href="../css/cart.css">
+<link rel="stylesheet" href="../css/checkout.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+<script src="../js/products-data.js"></script>
+</head>
+<body class="page-category page-signin page-cart page-checkout">
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+
+document.documentElement.classList.add("fx-hold");
+
+setTimeout(function() {
+  document.documentElement.classList.remove("fx-hold");
+}, 5e3);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span></span><span></span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote data-cursor>Request a quote</button>
+</header>
+
+<main id="main">
+  <div class="ct-wrap co-wrap">
+    <div class="ct-main">
+      <section class="ct-head" id="hero" aria-labelledby="coTitle">
+        <p class="eyebrow mono si-eyebrow"><span>Checkout</span><span id="coState">Step 1 of 3</span></p>
+        <h1 class="si-title ct-title" id="coTitle"><span class="si-t1">Pack the</span> <span class="si-t2"><b class="grad">order.</b></span></h1>
+        <p class="si-lede">Three short steps. Nothing is paid here: you receive a written quotation with price and delivery date to confirm first.</p>
+        <ol class="co-steps" aria-label="Checkout steps"><li class="on" data-k="0"><span class="mono">01</span>Contact</li><li data-k="1"><span class="mono">02</span>Delivery</li><li data-k="2"><span class="mono">03</span>Billing &amp; review</li></ol>
+      </section>
+
+      <form class="co-form" id="coForm" novalidate autocomplete="on">
+        <fieldset class="si-card co-step on" data-k="0">
+          <legend class="co-leg"><span class="mono">01</span>Who is ordering</legend>
+          <div class="co-grid">
+            <div class="field"><label for="co-name">Full name</label><div class="si-in"><input id="co-name" name="name" type="text" autocomplete="name" required ></div></div>
+            <div class="field"><label for="co-facility">Hospital, clinic or lab</label><div class="si-in"><input id="co-facility" name="facility" type="text" autocomplete="organization" required ></div></div>
+            <div class="field"><label for="co-phone">Mobile / WhatsApp</label><div class="si-in"><input id="co-phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel" required inputmode="tel"></div></div>
+            <div class="field"><label for="co-email">Email</label><div class="si-in"><input id="co-email" name="email" type="email" placeholder="you@hospital.org" autocomplete="email" required ></div></div>
+            <div class="field"><label for="co-role">Your role <span>(optional)</span></label><div class="si-in"><input id="co-role" name="role" type="text" placeholder="Purchase, lab head, biomedical engineer" autocomplete="organization-title" ></div></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="si-card co-step" data-k="1">
+          <legend class="co-leg"><span class="mono">02</span>Where it goes</legend>
+          <div class="co-grid">
+            <div class="field ac-wide"><label for="co-line1">Building and street</label><div class="si-in"><input id="co-line1" name="line1" type="text" autocomplete="address-line1" required ></div></div>
+            <div class="field ac-wide"><label for="co-line2">Area or landmark <span>(optional)</span></label><div class="si-in"><input id="co-line2" name="line2" type="text" autocomplete="address-line2" ></div></div>
+            <div class="field"><label for="co-city">City</label><div class="si-in"><input id="co-city" name="city" type="text" autocomplete="address-level2" required ></div></div>
+            <div class="field"><label for="co-state">State</label><div class="si-in su-sel"><select id="co-state" name="state" autocomplete="address-level1"><option value="">Choose a state</option><option>Andaman and Nicobar Islands</option><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chandigarh</option><option>Chhattisgarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jammu and Kashmir</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Ladakh</option><option>Lakshadweep</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Puducherry</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option></select></div></div>
+            <div class="field"><label for="co-pin">PIN / postal code</label><div class="si-in"><input id="co-pin" name="pin" type="text" autocomplete="postal-code" required inputmode="numeric" maxlength="10"></div></div>
+            <div class="field"><label for="co-country">Country</label><div class="si-in su-sel"><select id="co-country" name="country" autocomplete="country-name"><option>India</option><option>United Arab Emirates</option><option>Saudi Arabia</option><option>Qatar</option><option>Oman</option><option>Kenya</option><option>Tanzania</option><option>Uganda</option><option>Nigeria</option><option>Ghana</option><option>South Africa</option><option>Ethiopia</option><option>Zambia</option><option>Nepal</option><option>Bangladesh</option><option>Sri Lanka</option><option>Other</option></select></div></div>
+          </div>
+          <div class="co-checks">
+            <label class="si-check"><input type="checkbox" id="co-install" name="install" checked><span aria-hidden="true"></span><em>Install on site and train our staff</em></label>
+            <label class="si-check"><input type="checkbox" id="co-dock" name="dock"><span aria-hidden="true"></span><em>No lift or loading dock at the site (we bring extra hands)</em></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="si-card co-step" data-k="2">
+          <legend class="co-leg"><span class="mono">03</span>Billing and review</legend>
+          <div class="co-grid">
+            <div class="field"><label for="co-gst">GSTIN <span>(optional)</span></label><div class="si-in"><input id="co-gst" name="gst" type="text" placeholder="27ABCDE1234F1Z5" maxlength="15" spellcheck="false"></div></div>
+            <div class="field"><label for="co-po">Purchase order number <span>(optional)</span></label><div class="si-in"><input id="co-po" name="po" type="text" placeholder="If your purchase team issues one" ></div></div>
+          </div>
+          <fieldset class="co-pay"><legend class="mono">How you prefer to pay</legend>
+            <label><input type="radio" name="pay" value="After the quotation" checked><span><b>Decide after the quotation</b><small>Recommended. We send the price first.</small></span></label>
+            <label><input type="radio" name="pay" value="Bank transfer (NEFT / RTGS)"><span><b>Bank transfer</b><small>NEFT or RTGS against the proforma invoice</small></span></label>
+            <label><input type="radio" name="pay" value="Letter of credit (export)"><span><b>Letter of credit</b><small>For orders outside India</small></span></label>
+          </fieldset>
+          <div class="field"><label for="co-notes">Notes for the team <span>(optional)</span></label><div class="si-in"><textarea id="co-notes" name="notes" rows="3" placeholder="Delivery window, tender reference, accessories"></textarea></div></div>
+          <label class="si-check su-terms" id="coTermsL"><input type="checkbox" id="co-terms" name="terms"><span aria-hidden="true"></span><em>I agree to the <a href="termsandconditions.html" target="_blank" data-cursor>terms</a>. This is an order request; it becomes an order when I accept the quotation.</em></label>
+        </fieldset>
+        <p class="form-note mono si-note" id="coNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <aside class="ct-side">
+      <div class="ct-stage co-stage" id="coStage" aria-hidden="true"><p class="si-door-cap mono"><span>Packing station · 02</span><span id="coCase">Case open</span></p></div>
+      <div class="si-card ct-sum co-sum">
+        <p class="eyebrow mono">Your order</p>
+        <ul class="co-items" id="coItems"></ul>
+        <dl class="ct-dl"><div><dt>Units</dt><dd id="coUnits">0</dd></div><div><dt>Price</dt><dd>On written quotation</dd></div><div><dt>Installation</dt><dd id="coInst">Included</dd></div></dl>
+        <button class="btn btn-light btn-xl si-go" type="submit" form="coForm" id="coGo" data-cursor><span id="coGoTx">Place order request</span><i aria-hidden="true">→</i></button>
+        <a class="si-link co-edit" href="addtocart.html" data-cursor>Edit the list</a>
+        <p class="si-safe mono"><i aria-hidden="true"></i>Your details go only to the Afromeds team, for this order.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="q-volt">Voltage</label><select id="q-volt" name="voltage"><option value="">Not sure</option><option>100 V</option><option>110 V</option><option>115 V</option><option>120 V</option><option>220 V</option><option>230 V</option><option>240 V</option><option>415 V</option><option>480 V</option></select></div>
+      <div class="field"><label for="q-freq">Frequency</label><select id="q-freq" name="frequency"><option value="">Not sure</option><option>50 Hz</option><option>60 Hz</option></select></div>
+    </div>
+    <div class="field"><label for="q-msg">What do you need?</label><textarea id="q-msg" name="message" rows="3" placeholder="Equipment, quantity, delivery city"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<div class="si-flash" id="siFlash" aria-hidden="true"></div>
+<script>
+(function f() {
+  setTimeout(function() {
+    if (window.__afroReady) return;
+    if (document.readyState === "loading") return f();
+    document.documentElement.classList.add("no-webgl");
+    document.body.classList.add("ready");
+  }, 9e3);
+})();
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/checkout.js"></script>
+<script src="../js/fallback2d.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>

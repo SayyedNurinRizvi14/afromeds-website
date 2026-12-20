@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy policy — Afromeds</title>
+<meta name="description" content="How Afromeds handles the details you send when you ask for a quote: what we collect, why, who carries it, how long we keep it, and your rights.">
+<meta property="og:title" content="Privacy policy — Afromeds">
+<meta property="og:description" content="No account, no database, no tracking. Only what you choose to send.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/products/lab/lt-cwc101.webp">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/category.css">
+<link rel="stylesheet" href="../css/privacy.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+<script src="../js/products-data.js"></script>
+</head>
+<body class="page-category page-privacy">
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+
+document.documentElement.classList.add("fx-hold");
+
+setTimeout(function() {
+  document.documentElement.classList.remove("fx-hold");
+}, 5e3);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span></span><span></span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote data-cursor>Request a quote</button>
+</header>
+
+<main id="main">
+  <section class="pv-hero" id="hero" aria-labelledby="pvTitle">
+    <div class="pv-copy">
+      <p class="eyebrow mono">Privacy policy · Updated 30 October 2026 · 4 min read</p>
+      <h1 class="pv-title" id="pvTitle"><span>Your details,</span><span>handled like a <b class="grad">sample.</b></span></h1>
+      <p class="pv-lede">Labelled, kept only as long as it is needed, and never passed on. No account, no database, no tracking. Only what you choose to send, carried by WhatsApp or email straight to our team.</p>
+      <div class="cta-row"><a class="btn btn-light magnetic" href="#policy" data-cursor>Read the policy</a><button class="btn btn-ghost" type="button" id="pvPrint" data-cursor>Print or save as PDF</button></div>
+    </div>
+    <div class="pv-map" id="pvMap" aria-hidden="true">
+      <span class="pv-node" data-n="0">Your device</span><span class="pv-node" data-n="1">WhatsApp</span><span class="pv-node" data-n="2">Email</span><span class="pv-node" data-n="3">Afromeds team</span><span class="pv-node off" data-n="4">No server · no database</span>
+    </div>
+  </section>
+
+  <section class="pv-sum" aria-labelledby="sumTitle">
+    <h2 class="sr" id="sumTitle">The short version</h2>
+    <ul class="pv-cards">
+      <li class="pv-card" data-route="0"><span class="mono">01</span><b>No account, no database</b><p>There is no sign-in on this website and no server that stores what you type.</p></li>
+      <li class="pv-card" data-route="1"><span class="mono">02</span><b>You choose the channel</b><p>Forms open WhatsApp or your email app with the message written. Nothing is sent until you press send.</p></li>
+      <li class="pv-card" data-route="2"><span class="mono">03</span><b>No tracking</b><p>No analytics, no advertising cookies, no tracking pixels. A few settings stay on your own device.</p></li>
+      <li class="pv-card" data-route="3"><span class="mono">04</span><b>Ask, correct, delete</b><p>Write to us and we will tell you what we hold, correct it or delete it.</p></li>
+    </ul>
+  </section>
+
+  <section class="pv-body" id="policy" aria-label="Privacy policy">
+    <aside class="pv-rail" aria-label="Contents">
+      <p class="mono pv-rail-h">Contents</p>
+      <ol id="pvToc"><li><a href="#s-who" data-sec="who" data-cursor><span class="mono">01</span><b>Who we are</b></a></li><li><a href="#s-collect" data-sec="collect" data-cursor><span class="mono">02</span><b>What we collect</b></a></li><li><a href="#s-why" data-sec="why" data-cursor><span class="mono">03</span><b>Why we use it</b></a></li><li><a href="#s-site" data-sec="site" data-cursor><span class="mono">04</span><b>How this website handles your details</b></a></li><li><a href="#s-third" data-sec="third" data-cursor><span class="mono">05</span><b>Who else is involved</b></a></li><li><a href="#s-keep" data-sec="keep" data-cursor><span class="mono">06</span><b>How long we keep it</b></a></li><li><a href="#s-safe" data-sec="safe" data-cursor><span class="mono">07</span><b>How we keep it safe</b></a></li><li><a href="#s-rights" data-sec="rights" data-cursor><span class="mono">08</span><b>Your rights</b></a></li><li><a href="#s-children" data-sec="children" data-cursor><span class="mono">09</span><b>Children</b></a></li><li><a href="#s-changes" data-sec="changes" data-cursor><span class="mono">10</span><b>Changes to this policy</b></a></li><li><a href="#s-contact" data-sec="contact" data-cursor><span class="mono">11</span><b>Contact and grievances</b></a></li></ol>
+      <div class="pv-read" aria-hidden="true"><i id="pvRead"></i></div>
+    </aside>
+    <article class="pv-doc"><section class="pv-sec" id="s-who" data-sec="who"><header><span class="mono">01</span><h2>Who we are</h2></header><div class="pv-txt"><p>Afromeds supplies laboratory, sterilization, cold-chain, analytical, microscopy and diagnostic equipment to hospitals, clinics, laboratories and colleges. In this policy, “we” and “us” mean Afromeds, and “you” means anyone who uses this website or contacts us through it.</p>
+  <p>For anything about your personal data, write to <a href="mailto:info.afromeds@gmail.com">info.afromeds@gmail.com</a> or call <a href="tel:+918108057319">+91 81080 57319</a>.</p></div></section><section class="pv-sec" id="s-collect" data-sec="collect"><header><span class="mono">02</span><h2>What we collect</h2></header><div class="pv-txt"><p>Only what you choose to send us. When you ask for a quote, a catalogue or advice, the message can include:</p>
+  <ul><li>your name, and the hospital, clinic or laboratory you work for</li><li>your phone or WhatsApp number and your email address</li><li>your city, the equipment you are interested in, the quantity, and the voltage and frequency at your site</li><li>anything you write in the message itself</li></ul>
+  <p>When the message reaches us by WhatsApp or email, we also see what those services show to anyone you write to, such as your WhatsApp profile name or the email address you write from.</p>
+  <p>We do not ask for, and you should not send us, payment card details, passwords, or patient health information.</p></div></section><section class="pv-sec" id="s-why" data-sec="why"><header><span class="mono">03</span><h2>Why we use it</h2></header><div class="pv-txt"><p>We use your details only to:</p>
+  <ul><li>answer your question and prepare the quotation you asked for</li><li>confirm the model, configuration, power supply and delivery</li><li>deliver, install, train your staff and support the instrument after the sale</li><li>keep the records that an order, a warranty or the law requires</li></ul>
+  <p>We do not sell your details, and we do not give them to anyone for their own marketing. We will only send you product updates if you ask for them, and you can stop them at any time.</p></div></section><section class="pv-sec" id="s-site" data-sec="site"><header><span class="mono">04</span><h2>How this website handles your details</h2></header><div class="pv-txt"><p>This website has no sign-in and no database. When you fill in a form, your browser writes the message for you and opens WhatsApp or your email app with it. <b>Nothing reaches us until you press send there</b>, and you can change or delete anything before you do.</p>
+  <p>To make the site easier to use, your browser keeps a few small settings on your own device, never sent to us:</p>
+  <ul><li>the products you have added to Compare, and whether you prefer the grid or the list view</li><li>whether you have turned the ambient sound on, and whether you prefer reduced motion</li><li>for the current visit only, that the opening animation has already played</li></ul>
+  <p>You can remove these at any time by clearing this site’s data in your browser. We do not use analytics, advertising cookies or tracking pixels.</p></div></section><section class="pv-sec" id="s-third" data-sec="third"><header><span class="mono">05</span><h2>Who else is involved</h2></header><div class="pv-txt"><p>A few services carry your message or deliver parts of this website. Each handles data under its own privacy policy:</p>
+  <ul><li><b>WhatsApp</b> (Meta), when you send us a WhatsApp message</li><li><b>Your email provider and ours</b> (we use Gmail), when you email us</li><li><b>Google Fonts</b>, which delivers the typefaces, and <b>jsDelivr</b>, which delivers some of the site’s code. To load them, your browser connects to their servers, which can see your IP address.</li></ul>
+  <p>When we arrange delivery or installation, we share only the details needed for that job, such as a delivery address and a contact number, with the people doing it.</p></div></section><section class="pv-sec" id="s-keep" data-sec="keep"><header><span class="mono">06</span><h2>How long we keep it</h2></header><div class="pv-txt"><p>We keep your messages for as long as we need them for your enquiry, your order and its warranty and service, and for any records the law requires us to keep. After that we delete them. If you ask us to delete your details sooner, we will, unless the law requires us to keep them.</p></div></section><section class="pv-sec" id="s-safe" data-sec="safe"><header><span class="mono">07</span><h2>How we keep it safe</h2></header><div class="pv-txt"><p>Your messages stay in our WhatsApp and email accounts, which are protected with strong passwords and only used by the people who handle quotes, orders and service. We take reasonable care not to copy them anywhere they are not needed.</p>
+  <p>If we ever learn that your personal data has been exposed, we will tell you, and the authorities where the law requires it.</p></div></section><section class="pv-sec" id="s-rights" data-sec="rights"><header><span class="mono">08</span><h2>Your rights</h2></header><div class="pv-txt"><p>India’s Digital Personal Data Protection Act, 2023 gives you rights over your personal data. You can ask us:</p>
+  <ul><li>what personal data of yours we hold, and what we do with it</li><li>to correct, complete or update it</li><li>to delete it, and to stop using it if you withdraw your consent</li><li>to name someone who can act for you if you cannot</li></ul>
+  <p>Write to us by email or WhatsApp. We may ask you to confirm who you are before we act, so that we only ever give your data to you. If you are not satisfied with our answer, you can complain to the Data Protection Board of India.</p></div></section><section class="pv-sec" id="s-children" data-sec="children"><header><span class="mono">09</span><h2>Children</h2></header><div class="pv-txt"><p>This website is for hospitals, clinics, laboratories, colleges and the people who buy equipment for them. It is not meant for children, and we do not knowingly collect personal data from anyone under 18.</p></div></section><section class="pv-sec" id="s-changes" data-sec="changes"><header><span class="mono">10</span><h2>Changes to this policy</h2></header><div class="pv-txt"><p>If we change how we handle your data, we will update this page and the date at the top. This version was last updated on 30 October 2026.</p></div></section><section class="pv-sec" id="s-contact" data-sec="contact"><header><span class="mono">11</span><h2>Contact and grievances</h2></header><div class="pv-txt"><p>For any question, request or complaint about your personal data:</p>
+  <div class="pv-contacts"><a href="mailto:info.afromeds@gmail.com" data-cursor><span class="mono">Email</span>info.afromeds@gmail.com</a><a href="tel:+918108057319" data-cursor><span class="mono">Call or WhatsApp</span>+91 81080 57319</a><a href="https://wa.me/918356899033" target="_blank" rel="noopener" data-cursor><span class="mono">WhatsApp</span>+91 83568 99033</a></div></div></section>
+      <p class="pv-note mono">This policy describes how this website and our team handle personal data today. It is general information, not legal advice.</p>
+    </article>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="q-volt">Voltage</label><select id="q-volt" name="voltage"><option value="">Not sure</option><option>100 V</option><option>110 V</option><option>115 V</option><option>120 V</option><option>220 V</option><option>230 V</option><option>240 V</option><option>415 V</option><option>480 V</option></select></div>
+      <div class="field"><label for="q-freq">Frequency</label><select id="q-freq" name="frequency"><option value="">Not sure</option><option>50 Hz</option><option>60 Hz</option></select></div>
+    </div>
+    <div class="field"><label for="q-msg">What do you need?</label><textarea id="q-msg" name="message" rows="3" placeholder="Equipment, quantity, delivery city"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<script>
+(function f() {
+  setTimeout(function() {
+    if (window.__afroReady) return;
+    if (document.readyState === "loading") return f();
+    document.documentElement.classList.add("no-webgl");
+    document.body.classList.add("ready");
+  }, 9e3);
+})();
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/privacy.js"></script>
+<script src="../js/fallback2d.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>

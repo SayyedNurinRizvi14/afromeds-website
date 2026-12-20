@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Product Catalogue — Afromeds</title>
+<meta name="description" content="The product catalogue for each Afromeds instrument: overview, technical specifications, features, applications and rotor or accessory tables, ready to save as PDF.">
+<meta property="og:title" content="Laboratory Equipment — Afromeds">
+<meta property="og:description" content="Centrifuges, incubators, water baths and balances, with full specifications.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/products/lab/lt-cwc101.webp">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/category.css">
+<link rel="stylesheet" href="../css/subcategory.css">
+<link rel="stylesheet" href="../css/allproduct.css">
+<link rel="stylesheet" href="../css/allcatalog.css">
+<link rel="stylesheet" href="../css/singlecatalog.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/flipbook.css">
+<link rel="stylesheet" href="../css/fx.css">
+<script src="../js/vendor/gsap.min.js"></script>
+<script src="../js/vendor/ScrollTrigger.min.js"></script>
+<script src="../js/vendor/CustomEase.min.js"></script>
+<script src="../js/vendor/Flip.min.js"></script>
+<script src="../js/vendor/lenis.min.js"></script>
+<script src="../js/products-data.js"></script>
+</head>
+<body class="page-category page-sub page-all page-single">
+<script>
+try {
+  history.scrollRestoration = "manual";
+} catch (e) {}
+
+if (!location.hash) scrollTo(0, 0);
+
+document.documentElement.classList.add("fx-hold");
+
+setTimeout(function() {
+  document.documentElement.classList.remove("fx-hold");
+}, 5e3);
+</script>
+<div class="cursor" hidden aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span></span><span></span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="fallback-bg" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="afromeds home"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346"></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="allproduct.html" data-cursor><span class="scr">Products</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="compare.html" data-cursor><span class="scr">Compare</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
+    <a href="contactus.html" data-cursor><span class="scr">Contact</span></a>
+  </nav>
+  <button class="btn btn-light nav-cta magnetic" type="button" data-quote data-cursor>Request a quote</button>
+</header>
+
+<main id="main">
+  <section class="sc1-hero" id="hero" aria-labelledby="pcName">
+    <div class="sc1-sticky">
+      <div class="sc1-copy">
+        <p class="eyebrow mono">Product catalogue · <span id="pcRange"></span></p>
+        <h1 class="sc1-title" id="pcName"></h1>
+        <p class="mono sc1-model" id="pcModel"></p>
+        <p class="sc1-lede" id="pcLede"></p>
+        <div class="cta-row">
+          <button class="btn btn-light magnetic qv-book" type="button" id="pcBook" data-book-id="" data-cursor>Open the book</button>
+          <button class="btn btn-ghost" type="button" id="pcPdf" data-cursor>Download PDF</button>
+          <button class="btn btn-ghost" type="button" data-quote id="pcQuote" data-cursor>Request product information</button>
+        </div>
+        <div class="sc1-switch">
+          <button type="button" class="sw-btn" id="pcPrev" aria-label="Previous product">←</button>
+          <label class="sort"><span class="sr-only">Choose a product catalogue</span><select id="pcPick"></select></label>
+          <button type="button" class="sw-btn" id="pcNext" aria-label="Next product">→</button>
+        </div>
+      </div>
+      <p class="sc1-hint mono" aria-hidden="true">Scroll to turn the cover</p>
+    </div>
+  </section>
+
+  <section class="doc-wrap" id="doc" aria-label="Catalogue pages">
+    <nav class="doc-index" aria-label="Pages" id="docIndex"></nav>
+    <div class="doc" id="docPages"></div>
+  </section>
+
+  <section class="sc1-more" aria-labelledby="mcTitle">
+    <div class="md-head"><p class="eyebrow mono">More catalogues</p><h2 class="display" id="mcTitle">From the same <b class="grad">range.</b></h2></div>
+    <div class="mc-rail" id="mcRail"></div>
+    <div class="cta-row" style="margin-top:var(--s4)"><a class="btn btn-ghost" href="allcatalog.html">All catalogues</a></div>
+  </section>
+</main>
+<dialog data-lenis-prevent class="qv" id="qv" aria-labelledby="qvName">
+  <div class="qv-in">
+    <div class="qv-stage" id="qvStage">
+      <div class="qv-glow" aria-hidden="true"></div>
+      <div class="qv-ring" aria-hidden="true"></div>
+      <div class="qv-imgs" id="qvImgs"></div>
+      <div class="qv-thumbs" id="qvThumbs" role="tablist" aria-label="Photos"></div>
+      <div class="qv-nav"><button type="button" id="qvPrev" aria-label="Previous product">←</button><span class="mono" id="qvIdx"></span><button type="button" id="qvNext" aria-label="Next product">→</button></div>
+    </div>
+    <div class="qv-info" id="qvInfo">
+      <button class="qv-close" type="button" id="qvClose" aria-label="Close">×</button>
+      <p class="mono qv-sub" id="qvSub"></p>
+      <h2 class="display qv-name" id="qvName"></h2>
+      <p class="mono qv-model" id="qvModel"></p>
+      <p class="qv-app" id="qvApp"></p>
+      <dl class="qv-figs" id="qvFigs"></dl>
+      <div class="qv-tabs" role="tablist" id="qvTabs"></div>
+      <div class="qv-panel" id="qvPanel"></div>
+      <div class="qv-actions">
+        <button class="btn btn-light" type="button" id="qvQuote">Get quote</button>
+        <label class="qv-cmp"><input type="checkbox" id="qvCmp"><span>Compare</span></label>
+        <a class="btn btn-ghost" id="qvFull" href="description.html" hidden>Full product page</a>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo"><img src="../assets/logo.png" alt="afromeds" width="2029" height="346" loading="lazy"></div>
+    <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="category.html">Laboratory equipment</a><a href="subcategory.html">High-speed centrifuges</a><a href="allproduct.html">All products</a><a href="searchproduct.html">Search</a><a href="allcatalog.html">Catalogues</a><a href="description.html">Cell washer centrifuge</a><a href="compare.html">Compare products</a></nav>
+    <div class="footer-addr"><p class="mono">Laboratory · Sterilization · Cold chain · Analytical · Microscopy · Diagnostics</p><button class="btn btn-light btn-sm" type="button" data-quote data-cursor>Request a quote</button></div>
+  </div>
+  <div class="footer-bottom mono"><span>© 2026 Afromeds</span><span>Medical &amp; laboratory equipment</span></div>
+</footer>
+
+<div class="tray" id="tray" hidden>
+  <div class="tray-items" id="trayItems"></div>
+  <span class="mono tray-note" id="trayNote"></span>
+  <button class="btn btn-ghost btn-sm" type="button" id="trayClear">Clear</button>
+  <a class="btn btn-light btn-sm" href="compare.html" id="trayGo">Compare</a>
+</div>
+
+<dialog data-lenis-prevent class="quote" id="quote" aria-labelledby="quoteTitle">
+  <form id="quoteForm" method="dialog" novalidate>
+    <div class="quote-head"><h2 class="display" id="quoteTitle">Request a quote</h2><button class="quote-close" type="button" id="quoteClose" aria-label="Close">×</button></div>
+    <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="q-facility">Hospital, clinic or lab</label><input id="q-facility" name="facility" autocomplete="organization"></div>
+    <div class="field-row">
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="q-volt">Voltage</label><select id="q-volt" name="voltage"><option value="">Not sure</option><option>100 V</option><option>110 V</option><option>115 V</option><option>120 V</option><option>220 V</option><option>230 V</option><option>240 V</option><option>415 V</option><option>480 V</option></select></div>
+      <div class="field"><label for="q-freq">Frequency</label><select id="q-freq" name="frequency"><option value="">Not sure</option><option>50 Hz</option><option>60 Hz</option></select></div>
+    </div>
+    <div class="field"><label for="q-msg">What do you need?</label><textarea id="q-msg" name="message" rows="3" placeholder="Equipment, quantity, delivery city"></textarea></div>
+    <p class="form-note mono" id="formNote" role="status"></p>
+    <button class="btn btn-light" type="submit">Send request</button>
+  </form>
+</dialog>
+
+<script>
+(function f() {
+  setTimeout(function() {
+    if (window.__afroReady) return;
+    if (document.readyState === "loading") return f();
+    document.documentElement.classList.add("no-webgl");
+    document.body.classList.add("ready");
+  }, 9e3);
+})();
+</script>
+<script src="../js/three-bundle.js"></script>
+<script src="../js/shaders.js"></script>
+<script>
+if (location.protocol === "file:") document.write('<script src="../js/images.js"><\/script><script src="../js/images-all.js"><\/script><script src="../js/images-all-full.js"><\/script><script src="../js/images-sub.js"><\/script>');
+</script>
+<script src="../js/catalogue.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/flipbook.js"></script>
+<script src="../js/singlecatalog.js"></script>
+<script src="../js/fallback2d.js"></script>
+<script src="../js/fx.js"></script>
+</body>
+</html>
