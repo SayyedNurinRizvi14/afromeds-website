@@ -30,3 +30,13 @@ Open `index.html` (or `html/index.html`) in a browser, or run it with the Live S
 ## Author
 
 **Sayyed Nurin Zehra Rizvi**, UI Developer Trainee, Labtron Equipment Ltd
+
+
+## Project status
+
+**Current:** UI and Frontend
+
+**Note from the developer:** At present, only the VilcoLab website (https://github.com/SayyedNurinRizvi14/vilcolab-nextjs-website) is full stack (UI, Frontend and Backend). With the approval of the management, I would like to add the backend to this project and the other projects as well, so that all of them become full stack. I look forward to your guidance.
+
+Sayyed Nurin Zehra Rizvi
+UI Developer Trainee
